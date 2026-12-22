@@ -1,25 +1,25 @@
 {
-  "file": "pkg-715db4f148b3fd05.enc",
-  "notes": "延遲修正：緩衝\u003e80ms自動降位元率、目標緩衝\u003c50ms",
+  "file": "pkg-8e643bc9e63ed7b2.enc",
+  "notes": "緩衝緊急降速：緩衝\u003e150ms或RTT\u003e200ms立即減半，含面板按鍵修正",
   "parts": [
     {
-      "file": "pkg-715db4f148b3fd05.enc.part01",
-      "sha256": "ad95f02351f45a1c17396906e40234a30bfa17cf294cda1ac1b693175ba5bfd6",
+      "file": "pkg-8e643bc9e63ed7b2.enc.part01",
+      "sha256": "122bd623ddaeb15d59a26fc109a64e2bc8a25b2532407085174f982cf7b83a99",
       "size": 16777216
     },
     {
-      "file": "pkg-715db4f148b3fd05.enc.part02",
-      "sha256": "8ad758bffab6bc1dc13f95f595b931c7d02cc8ee334fd0a7d6df7f913e2f62f8",
+      "file": "pkg-8e643bc9e63ed7b2.enc.part02",
+      "sha256": "151772ca1e4970465f917d8cc2b4577934c25bd0ee76538bf5a08cfe13538101",
       "size": 16777216
     },
     {
-      "file": "pkg-715db4f148b3fd05.enc.part03",
-      "sha256": "3e81d9e93fe4fd2a247ea316bebeca7e8b83fb97d10eecf5c32473b896a75986",
-      "size": 16738631
+      "file": "pkg-8e643bc9e63ed7b2.enc.part03",
+      "sha256": "4b71035952d7d8dfda13f030e792aed0258a0262899db61c1b618f7ead311cff",
+      "size": 11764512
     }
   ],
-  "sha256": "5e83ede7e196ad03cb2cf33b2daff552d6f63673917e3420dbf9f431428ac7a7",
-  "signature": "s+QLMCV6rS3H8SKs6OP+QCLJ5U1uYIaZCZ7jBwkFgbqYgZZxBLeNe478tmjNICk8FVI4+1h2Xj7laV0xgBl1AA==",
-  "size": 50293063,
-  "version": "1.4.9"
+  "sha256": "e136aeb9b1129824e8122300d9f789ec4a639233d01f01a0be3fe8105f15fb12",
+  "signature": "LijKp0QXtlpG0lTpMTnUlG3ZPw2GrvZqrkb92vRxMFrYxGG716CVPcd5t/CEHPcf8pxx5/QB+HWFg0Al7Ag5Dg==",
+  "size": 45318944,
+  "version": "1.4.11"
 }
