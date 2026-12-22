@@ -1,25 +1,25 @@
 {
-  "file": "pkg-e90c01940b18459d.enc",
-  "notes": "鍵盤按鍵修正＋連線數據顯示＋iPad狀態列不蓋畫面",
+  "file": "pkg-b6b6f8708e998106.enc",
+  "notes": "輸入全斷+fps浮動修正",
   "parts": [
     {
-      "file": "pkg-e90c01940b18459d.enc.part01",
-      "sha256": "e3191028ddccc97950852384121a85e6b5edcaa477f85a4b7c0fa774af45214b",
+      "file": "pkg-b6b6f8708e998106.enc.part01",
+      "sha256": "831ca05bb7f27ef90646c471952e6847dbe27355ca5cabc1174e9d7120a24835",
       "size": 16777216
     },
     {
-      "file": "pkg-e90c01940b18459d.enc.part02",
-      "sha256": "cb3c3bcb34f202785aeb1d55c3423a88aa340bd67d86068f1f95b3f4cd6cd6f2",
+      "file": "pkg-b6b6f8708e998106.enc.part02",
+      "sha256": "4a8a4a43e8a0e2abf39c763e9d3c6d42839c3149e2e2a4734d8285702e61d52a",
       "size": 16777216
     },
     {
-      "file": "pkg-e90c01940b18459d.enc.part03",
-      "sha256": "35ef03b2da8451f7ed359fe83ad4ed830732c65a14354fb990caac67988f6570",
-      "size": 11777688
+      "file": "pkg-b6b6f8708e998106.enc.part03",
+      "sha256": "06be449e154c37586c85d82c75f2180344810c8fa994db6b3bbbb5572c483641",
+      "size": 11964905
     }
   ],
-  "sha256": "06333107d8a0675a6e7501ed40ff8ba12bc1f8217a5e2fac870deb1cd097936b",
-  "signature": "Wm626fQCwvp7Bya89zSkaNYO9+FSJX0dpXI9iJbLeJ2nhFtA+Yg9BsxgG6CkffUyQgZKfzj7OqC9XpvUAKMZCg==",
-  "size": 45332120,
-  "version": "1.5.4"
+  "sha256": "d5db0ab235af4f741cf6c789b689715716b01c8c272877b74c3a31537f053e48",
+  "signature": "n5SNCgW/hkLdihJjOhHRvI8//CEBor9r/Ni7vv4WquwoWPvPc5xkU00Pdq/F5lAJTTWtJnhe8ysbfKqN6/BcCg==",
+  "size": 45519337,
+  "version": "1.5.6"
 }
