@@ -1,25 +1,25 @@
 {
-  "file": "pkg-64dad02a3769bc04.enc",
-  "notes": "鍵盤自動上推＋更新日誌",
+  "file": "pkg-8a4709c2b5353ce7.enc",
+  "notes": "鍵盤快捷鈕＋滑鼠時藏捲動條",
   "parts": [
     {
-      "file": "pkg-64dad02a3769bc04.enc.part01",
-      "sha256": "67303ee002208db792d61bd3a02ecf2c04c25609350ac044cdfb37609b500df1",
+      "file": "pkg-8a4709c2b5353ce7.enc.part01",
+      "sha256": "de24684f541f07e2e971092f60f7344647ebbf640f55589f2291554f050a4e72",
       "size": 16777216
     },
     {
-      "file": "pkg-64dad02a3769bc04.enc.part02",
-      "sha256": "08ffd39476d06b4413b6961fbfb9739bc723823b3b3768b560e358b508c0193c",
+      "file": "pkg-8a4709c2b5353ce7.enc.part02",
+      "sha256": "ef2a02f3bc3929ecb1b4a5cc7ba44e6958eba6ccca56a2f0ea3297d4809f68d4",
       "size": 16777216
     },
     {
-      "file": "pkg-64dad02a3769bc04.enc.part03",
-      "sha256": "b9d6df3b839ec5f7f7d9ea97daf52a846d0f43bd9ebfc086773ee363f064e2b8",
-      "size": 11769861
+      "file": "pkg-8a4709c2b5353ce7.enc.part03",
+      "sha256": "4a2c3b3db4057be4ebafd27eb92894f16330c0478faa17833e18c39e63e6ef83",
+      "size": 11772975
     }
   ],
-  "sha256": "25dfa34fbde0ae69272692209d94177c965605dd8445aab31f2bac5dac324818",
-  "signature": "D5DduooLOqxrRCjLkW7XQPrOLY8PfXLZmRExQtgIY5fAWc3lX63hOiex+ekgOD2EkCi/AMXMxWH5FBE1nUpHCA==",
-  "size": 45324293,
-  "version": "1.5.2"
+  "sha256": "22bca79e5169259af25cc26a9e74fe8c7581a9ac9f8ab595d9e56d45f5e0aada",
+  "signature": "kmngywFonYuSiXFVQW+JnZHyETLEPPR5cQU8FDw3efek7yGBweWyq3SiAYjZqajP3uqscwp+g21hM+QDClaKAg==",
+  "size": 45327407,
+  "version": "1.5.3"
 }
