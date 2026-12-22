@@ -1,25 +1,25 @@
 {
-  "file": "pkg-29e9bc66c658955c.enc",
-  "notes": "影音解耦降延遲",
+  "file": "pkg-64dad02a3769bc04.enc",
+  "notes": "鍵盤自動上推＋更新日誌",
   "parts": [
     {
-      "file": "pkg-29e9bc66c658955c.enc.part01",
-      "sha256": "c779828328868981606a592a1a76a6b59b184c354ab97cec4ba605fa866a7388",
+      "file": "pkg-64dad02a3769bc04.enc.part01",
+      "sha256": "67303ee002208db792d61bd3a02ecf2c04c25609350ac044cdfb37609b500df1",
       "size": 16777216
     },
     {
-      "file": "pkg-29e9bc66c658955c.enc.part02",
-      "sha256": "51ccf7090dca221951e0b546793e14a75fa87718e5b99817d84ddee343c636ec",
+      "file": "pkg-64dad02a3769bc04.enc.part02",
+      "sha256": "08ffd39476d06b4413b6961fbfb9739bc723823b3b3768b560e358b508c0193c",
       "size": 16777216
     },
     {
-      "file": "pkg-29e9bc66c658955c.enc.part03",
-      "sha256": "6da90aa00a9b4a866e826c9c2d8e40394acc653bd0a33f41040a72f828f1dec2",
-      "size": 11768975
+      "file": "pkg-64dad02a3769bc04.enc.part03",
+      "sha256": "b9d6df3b839ec5f7f7d9ea97daf52a846d0f43bd9ebfc086773ee363f064e2b8",
+      "size": 11769861
     }
   ],
-  "sha256": "b882abf5edbc802f633c58ff95bb2bc834ce4494bae7b3c1d8ec3abe1737f085",
-  "signature": "hU1KQaV4jPA4lSAbDVmrs1JokLfa1TE7ypsRKaEjZuO6K06Lq4sI8xKhC4CHFObaKCqHCSfOq+jacYw8hQRaDA==",
-  "size": 45323407,
-  "version": "1.5.1"
+  "sha256": "25dfa34fbde0ae69272692209d94177c965605dd8445aab31f2bac5dac324818",
+  "signature": "D5DduooLOqxrRCjLkW7XQPrOLY8PfXLZmRExQtgIY5fAWc3lX63hOiex+ekgOD2EkCi/AMXMxWH5FBE1nUpHCA==",
+  "size": 45324293,
+  "version": "1.5.2"
 }
