@@ -1,25 +1,25 @@
 {
-  "file": "pkg-b6b6f8708e998106.enc",
-  "notes": "輸入全斷+fps浮動修正",
+  "file": "pkg-b8893f6fbfecf112.enc",
+  "notes": "修約10秒重連循環+主機最高權限可操作管理員視窗",
   "parts": [
     {
-      "file": "pkg-b6b6f8708e998106.enc.part01",
-      "sha256": "831ca05bb7f27ef90646c471952e6847dbe27355ca5cabc1174e9d7120a24835",
+      "file": "pkg-b8893f6fbfecf112.enc.part01",
+      "sha256": "fd0d29ce4cd12e981ca9e562de02c8bbf058d3cee9d90070a9446991be2c5bfc",
       "size": 16777216
     },
     {
-      "file": "pkg-b6b6f8708e998106.enc.part02",
-      "sha256": "4a8a4a43e8a0e2abf39c763e9d3c6d42839c3149e2e2a4734d8285702e61d52a",
+      "file": "pkg-b8893f6fbfecf112.enc.part02",
+      "sha256": "a9c5b5c2daf77f1a83041d7c2300a70b0858abfc802f4ae9ac5089b252f5c50d",
       "size": 16777216
     },
     {
-      "file": "pkg-b6b6f8708e998106.enc.part03",
-      "sha256": "06be449e154c37586c85d82c75f2180344810c8fa994db6b3bbbb5572c483641",
-      "size": 11964905
+      "file": "pkg-b8893f6fbfecf112.enc.part03",
+      "sha256": "01b097f95620531fa69c3953a4dcaeac81ff0edbb737d88216f5efb990438121",
+      "size": 11937204
     }
   ],
-  "sha256": "d5db0ab235af4f741cf6c789b689715716b01c8c272877b74c3a31537f053e48",
-  "signature": "n5SNCgW/hkLdihJjOhHRvI8//CEBor9r/Ni7vv4WquwoWPvPc5xkU00Pdq/F5lAJTTWtJnhe8ysbfKqN6/BcCg==",
-  "size": 45519337,
-  "version": "1.5.6"
+  "sha256": "d11c875d4bca3f78a74b53c3a2e0ccb7eb2cd6973dba21b9e578469959dd9c5f",
+  "signature": "A0iHHSLE5CCSPyfR5LIAFIUKAGEx68wR7VKjHLtlXJITurSx9ixdzuD4dFHhV+2B8H6D0MPDj43Z5LgBh1oNBw==",
+  "size": 45491636,
+  "version": "1.5.7"
 }
