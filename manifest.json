@@ -1,25 +1,25 @@
 {
-  "file": "pkg-541751723721ed49.enc",
-  "notes": "線上更新分片下載修正（更新包切小片逐片下載重組）",
+  "file": "pkg-fd59d23aed35a516.enc",
+  "notes": "v1.4.7 畫面凍結根治（真 IDR）＋面板全螢幕提示修正",
   "parts": [
     {
-      "file": "pkg-541751723721ed49.enc.part01",
-      "sha256": "77886f271fe1ad6e98da10336bef70e947bfe264694d200e9c81fcb5fd708ffb",
+      "file": "pkg-fd59d23aed35a516.enc.part01",
+      "sha256": "88cd3ce6cd05cdfe5d03bf829ef4a1eb7d46612cc8df2e8bc96433a2160438d5",
       "size": 16777216
     },
     {
-      "file": "pkg-541751723721ed49.enc.part02",
-      "sha256": "d6136f672ea8fc162d9a2893d3ef5c4e40185aac7a8b20991479a5fb7aa79b7b",
+      "file": "pkg-fd59d23aed35a516.enc.part02",
+      "sha256": "02694b4b804852b8ff847e6e69d7b22ec37e146eb12dc5c37dc47da3dc0a4cce",
       "size": 16777216
     },
     {
-      "file": "pkg-541751723721ed49.enc.part03",
-      "sha256": "71b36942d8e3d1468065f875b136ccf75516b77f8a3ebe6091e857c70f31c502",
-      "size": 11757961
+      "file": "pkg-fd59d23aed35a516.enc.part03",
+      "sha256": "de604c3a26a1574da110e2ac467982764837bf92d69efe4e5e6fa3a93ae1603c",
+      "size": 11761624
     }
   ],
-  "sha256": "5afff2f0e723cdbb261b45d69463ef0b4214c79ca775fe9212b005b47d7c17c1",
-  "signature": "fU/+J15GfqVfUPC+6yEVJKj4oXPbKKylj8Sma/sdJmT6snenJAXTFpmNiuus3GDaQ1mIto1nHrMcstJajArcDQ==",
-  "size": 45312393,
-  "version": "1.4.6"
+  "sha256": "6ab2ba9c81bdbf278194b7bbde4b279bf5f7ccdbd5cc0af19292632b078b1876",
+  "signature": "To1KB8dZMGsXORIylKGj2FeR5SudYGE/g0ZMAdauTF6T7OSCGWfCPgzpCK7+BOLfrKF1BZlcwpKIWoSAkWZdAw==",
+  "size": 45316056,
+  "version": "1.4.7"
 }
