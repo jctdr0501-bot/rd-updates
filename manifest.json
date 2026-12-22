@@ -1,25 +1,25 @@
 {
-  "file": "pkg-ef4d5d796f89ba37.enc",
-  "notes": "修 iPad 連線數據不顯示",
+  "file": "pkg-e90c01940b18459d.enc",
+  "notes": "鍵盤按鍵修正＋連線數據顯示＋iPad狀態列不蓋畫面",
   "parts": [
     {
-      "file": "pkg-ef4d5d796f89ba37.enc.part01",
-      "sha256": "6f29363832bb76edf0073829ae8887cef6248a0a9b8d75b146d439cfd0a57923",
+      "file": "pkg-e90c01940b18459d.enc.part01",
+      "sha256": "e3191028ddccc97950852384121a85e6b5edcaa477f85a4b7c0fa774af45214b",
       "size": 16777216
     },
     {
-      "file": "pkg-ef4d5d796f89ba37.enc.part02",
-      "sha256": "6bf69e927282a6c2fcf674bdceeae0b9b0335442c8e8f7f46c203c518c81b5d0",
+      "file": "pkg-e90c01940b18459d.enc.part02",
+      "sha256": "cb3c3bcb34f202785aeb1d55c3423a88aa340bd67d86068f1f95b3f4cd6cd6f2",
       "size": 16777216
     },
     {
-      "file": "pkg-ef4d5d796f89ba37.enc.part03",
-      "sha256": "a26ac382d48ff974090ed7e734ab57ade8d8a888fd45469d3e382386135c0eef",
-      "size": 16566208
+      "file": "pkg-e90c01940b18459d.enc.part03",
+      "sha256": "35ef03b2da8451f7ed359fe83ad4ed830732c65a14354fb990caac67988f6570",
+      "size": 11777688
     }
   ],
-  "sha256": "65adba7b586bcd3b52477e962097021b61a852d4190338ed625eebca12b6b6e4",
-  "signature": "HeTjHQTNc50AUEI2/A74SJ+WpIA96YMtyrsabOO21SocdlNM9D4KsPLvI6jbXcHni32XJ4m4wBbmig6ki2P7DQ==",
-  "size": 50120640,
-  "version": "1.5.4"
+  "sha256": "06333107d8a0675a6e7501ed40ff8ba12bc1f8217a5e2fac870deb1cd097936b",
+  "signature": "Wm626fQCwvp7Bya89zSkaNYO9+FSJX0dpXI9iJbLeJ2nhFtA+Yg9BsxgG6CkffUyQgZKfzj7OqC9XpvUAKMZCg==",
+  "size": 45332120,
+  "version": "1.5.5"
 }
