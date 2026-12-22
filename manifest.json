@@ -1,25 +1,25 @@
 {
-  "file": "pkg-0adeb0d3c17e3fc5.enc",
-  "notes": "防降速崩潰：位元率下限5Mbps、緩衝統計修正",
+  "file": "pkg-328890cf5c91fc42.enc",
+  "notes": "跳幀根治+固定畫質",
   "parts": [
     {
-      "file": "pkg-0adeb0d3c17e3fc5.enc.part01",
-      "sha256": "dc7705b49b29b553c870756c55f8940f62525e1ef19c648ce8e6e734a16b85f0",
+      "file": "pkg-328890cf5c91fc42.enc.part01",
+      "sha256": "cf9916fb82326661ba974949e3007bf5652e41a304c5aecc0b5c6f0d5d842b8b",
       "size": 16777216
     },
     {
-      "file": "pkg-0adeb0d3c17e3fc5.enc.part02",
-      "sha256": "82da524f594fe53a90d4aad00c8fcea0a4de57d3ac1edc1c3ecbace6bea0f54e",
+      "file": "pkg-328890cf5c91fc42.enc.part02",
+      "sha256": "026801dee09ee7aca8224fa53069f87df43f40ab6070f1c8340664139c216f7c",
       "size": 16777216
     },
     {
-      "file": "pkg-0adeb0d3c17e3fc5.enc.part03",
-      "sha256": "bec5f8b422c8d02093485b48441a4a9e99d9496644e65c62daea998156629fa3",
-      "size": 11763759
+      "file": "pkg-328890cf5c91fc42.enc.part03",
+      "sha256": "2ea07b2a73e9cb8a4390d116a71574218299682c5499e86b21b54e3571018499",
+      "size": 16556989
     }
   ],
-  "sha256": "15aaf9a03e9ce460df9547db889eae428a245709cdd9abf826fd4d80018d6032",
-  "signature": "5yJqjc/zXBU4punjgPsNg3qJwqMxmLIdltAQ83Zpkok+kHetbsgq/XArGldOL6iDkFMl0edWHbKC6bAb2hAsCg==",
-  "size": 45318191,
-  "version": "1.4.12"
+  "sha256": "ccbe3bb15adb3094d54fd82a54bddeaefab170f01f8eaeec037f826082d4d735",
+  "signature": "IwXKMfgfjtzgAuRwL3Jorfab+Vj7XWt/x4y3888e0o0pv1pbhNWt1z6yAYhHWrdyntrYoqr6exKAz/XNW7HiCw==",
+  "size": 50111421,
+  "version": "1.5.0"
 }
