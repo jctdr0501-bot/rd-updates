@@ -1,25 +1,25 @@
 {
-  "file": "pkg-328890cf5c91fc42.enc",
-  "notes": "跳幀根治+固定畫質",
+  "file": "pkg-29e9bc66c658955c.enc",
+  "notes": "影音解耦降延遲",
   "parts": [
     {
-      "file": "pkg-328890cf5c91fc42.enc.part01",
-      "sha256": "cf9916fb82326661ba974949e3007bf5652e41a304c5aecc0b5c6f0d5d842b8b",
+      "file": "pkg-29e9bc66c658955c.enc.part01",
+      "sha256": "c779828328868981606a592a1a76a6b59b184c354ab97cec4ba605fa866a7388",
       "size": 16777216
     },
     {
-      "file": "pkg-328890cf5c91fc42.enc.part02",
-      "sha256": "026801dee09ee7aca8224fa53069f87df43f40ab6070f1c8340664139c216f7c",
+      "file": "pkg-29e9bc66c658955c.enc.part02",
+      "sha256": "51ccf7090dca221951e0b546793e14a75fa87718e5b99817d84ddee343c636ec",
       "size": 16777216
     },
     {
-      "file": "pkg-328890cf5c91fc42.enc.part03",
-      "sha256": "2ea07b2a73e9cb8a4390d116a71574218299682c5499e86b21b54e3571018499",
-      "size": 16556989
+      "file": "pkg-29e9bc66c658955c.enc.part03",
+      "sha256": "6da90aa00a9b4a866e826c9c2d8e40394acc653bd0a33f41040a72f828f1dec2",
+      "size": 11768975
     }
   ],
-  "sha256": "ccbe3bb15adb3094d54fd82a54bddeaefab170f01f8eaeec037f826082d4d735",
-  "signature": "IwXKMfgfjtzgAuRwL3Jorfab+Vj7XWt/x4y3888e0o0pv1pbhNWt1z6yAYhHWrdyntrYoqr6exKAz/XNW7HiCw==",
-  "size": 50111421,
-  "version": "1.5.0"
+  "sha256": "b882abf5edbc802f633c58ff95bb2bc834ce4494bae7b3c1d8ec3abe1737f085",
+  "signature": "hU1KQaV4jPA4lSAbDVmrs1JokLfa1TE7ypsRKaEjZuO6K06Lq4sI8xKhC4CHFObaKCqHCSfOq+jacYw8hQRaDA==",
+  "size": 45323407,
+  "version": "1.5.1"
 }
