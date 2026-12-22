@@ -1,25 +1,25 @@
 {
-  "file": "pkg-fd59d23aed35a516.enc",
-  "notes": "v1.4.7 畫面凍結根治（真 IDR）＋面板全螢幕提示修正",
+  "file": "pkg-7ff11b8c6e5e1f17.enc",
+  "notes": "雙裝置互踢修正+鎖定橫屏",
   "parts": [
     {
-      "file": "pkg-fd59d23aed35a516.enc.part01",
-      "sha256": "88cd3ce6cd05cdfe5d03bf829ef4a1eb7d46612cc8df2e8bc96433a2160438d5",
+      "file": "pkg-7ff11b8c6e5e1f17.enc.part01",
+      "sha256": "33c2fc5f0ca5b1eda37a4133d9388f156f6aa75bf09f66d388c0cd91b54de0fa",
       "size": 16777216
     },
     {
-      "file": "pkg-fd59d23aed35a516.enc.part02",
-      "sha256": "02694b4b804852b8ff847e6e69d7b22ec37e146eb12dc5c37dc47da3dc0a4cce",
+      "file": "pkg-7ff11b8c6e5e1f17.enc.part02",
+      "sha256": "081bb40d1e57b31a59397d11e210225d00b171f35196e7783dbf7ac444f8be36",
       "size": 16777216
     },
     {
-      "file": "pkg-fd59d23aed35a516.enc.part03",
-      "sha256": "de604c3a26a1574da110e2ac467982764837bf92d69efe4e5e6fa3a93ae1603c",
-      "size": 11761624
+      "file": "pkg-7ff11b8c6e5e1f17.enc.part03",
+      "sha256": "c7c1a343fd3f67b435b0f2d7d78f322e2013bd0c41caaf4a52208cce435b1db6",
+      "size": 11948046
     }
   ],
-  "sha256": "6ab2ba9c81bdbf278194b7bbde4b279bf5f7ccdbd5cc0af19292632b078b1876",
-  "signature": "To1KB8dZMGsXORIylKGj2FeR5SudYGE/g0ZMAdauTF6T7OSCGWfCPgzpCK7+BOLfrKF1BZlcwpKIWoSAkWZdAw==",
-  "size": 45316056,
-  "version": "1.4.7"
+  "sha256": "0de7f1890f921d2059a9f2d25fe5b7d424e6ac3c6e20669c93d6794053f6c71f",
+  "signature": "FZQ2HKdLFLAUX+FZbPktxVn0WKTzweo7yHZDWmHERQlUGMtlGGwb1pXPVhfX/dvDFaJuTEvvnVvhGex30WCADA==",
+  "size": 45502478,
+  "version": "1.4.8"
 }
