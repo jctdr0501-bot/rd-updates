@@ -1,25 +1,25 @@
 {
-  "file": "pkg-8a4709c2b5353ce7.enc",
-  "notes": "鍵盤快捷鈕＋滑鼠時藏捲動條",
+  "file": "pkg-ef4d5d796f89ba37.enc",
+  "notes": "修 iPad 連線數據不顯示",
   "parts": [
     {
-      "file": "pkg-8a4709c2b5353ce7.enc.part01",
-      "sha256": "de24684f541f07e2e971092f60f7344647ebbf640f55589f2291554f050a4e72",
+      "file": "pkg-ef4d5d796f89ba37.enc.part01",
+      "sha256": "6f29363832bb76edf0073829ae8887cef6248a0a9b8d75b146d439cfd0a57923",
       "size": 16777216
     },
     {
-      "file": "pkg-8a4709c2b5353ce7.enc.part02",
-      "sha256": "ef2a02f3bc3929ecb1b4a5cc7ba44e6958eba6ccca56a2f0ea3297d4809f68d4",
+      "file": "pkg-ef4d5d796f89ba37.enc.part02",
+      "sha256": "6bf69e927282a6c2fcf674bdceeae0b9b0335442c8e8f7f46c203c518c81b5d0",
       "size": 16777216
     },
     {
-      "file": "pkg-8a4709c2b5353ce7.enc.part03",
-      "sha256": "4a2c3b3db4057be4ebafd27eb92894f16330c0478faa17833e18c39e63e6ef83",
-      "size": 11772975
+      "file": "pkg-ef4d5d796f89ba37.enc.part03",
+      "sha256": "a26ac382d48ff974090ed7e734ab57ade8d8a888fd45469d3e382386135c0eef",
+      "size": 16566208
     }
   ],
-  "sha256": "22bca79e5169259af25cc26a9e74fe8c7581a9ac9f8ab595d9e56d45f5e0aada",
-  "signature": "kmngywFonYuSiXFVQW+JnZHyETLEPPR5cQU8FDw3efek7yGBweWyq3SiAYjZqajP3uqscwp+g21hM+QDClaKAg==",
-  "size": 45327407,
-  "version": "1.5.3"
+  "sha256": "65adba7b586bcd3b52477e962097021b61a852d4190338ed625eebca12b6b6e4",
+  "signature": "HeTjHQTNc50AUEI2/A74SJ+WpIA96YMtyrsabOO21SocdlNM9D4KsPLvI6jbXcHni32XJ4m4wBbmig6ki2P7DQ==",
+  "size": 50120640,
+  "version": "1.5.4"
 }
