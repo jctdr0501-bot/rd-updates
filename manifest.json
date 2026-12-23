@@ -1,25 +1,25 @@
 {
-  "file": "pkg-e181f585b5ad76b3.enc",
-  "notes": "游標形狀同步：視窗邊緣縮放符號/I型/手型跟電腦一樣，其他未動",
+  "file": "pkg-bae13427bca57e9d.enc",
+  "notes": "主機權限自檢自修：掉到一般權限自動修排程以最高權限重啟，面板/數據列顯示權限，Install先問再提升，跟隨游標設定記住；串流音訊未動",
   "parts": [
     {
-      "file": "pkg-e181f585b5ad76b3.enc.part01",
-      "sha256": "9a89bb20525c7c85783696c06adf313ea4c14ae884a6b5b85f804d1afc318106",
+      "file": "pkg-bae13427bca57e9d.enc.part01",
+      "sha256": "33ec08829742fbcdddf72cbc2ba77e2c4106714862c6c14f734b6bcedaf9b084",
       "size": 16777216
     },
     {
-      "file": "pkg-e181f585b5ad76b3.enc.part02",
-      "sha256": "dea547a1f4ccd5a91a629b0612dd66cf257c9daac411599713a66bfebb24fcfe",
+      "file": "pkg-bae13427bca57e9d.enc.part02",
+      "sha256": "50013909ead1a4a905b78e99a88fa89d8c4241312bbd4d86a20839631de421f7",
       "size": 16777216
     },
     {
-      "file": "pkg-e181f585b5ad76b3.enc.part03",
-      "sha256": "309a1aca47d7d7612f3bd5d61cc9aeee524b85ecd4bc3219b7da47350d4e5e40",
-      "size": 11940304
+      "file": "pkg-bae13427bca57e9d.enc.part03",
+      "sha256": "ca033f2bc2c23c8ec479ddeed169cedfbb6d8ae582a3793964c1a1bb1506d040",
+      "size": 11976091
     }
   ],
-  "sha256": "14ddc402ba2d08b0bf165d650fab4bb0f3dab389e27b179a5e2c5d89d497ba3f",
-  "signature": "fRjDGoZNyNNw5ojxV4EDCex8Cdfkgrj+KM5RuAcnytHXxAy3Xy1HcCfN9G+3OQq0ozYLfpd577UjLLgimK7GCg==",
-  "size": 45494736,
-  "version": "1.5.8"
+  "sha256": "f0992caceb18e6857cc7593db99d142a6f6e35afd554fb3bc8f6ff40e2ce32dc",
+  "signature": "/OIy7b+KtFkJEw5jj2FIaXk4iait7KiLN3JEDrRb9+LkpNUH0o9RKsAZSAuvEJ49DgPOFUGwijoUMQms4UirDA==",
+  "size": 45530523,
+  "version": "1.5.9"
 }
