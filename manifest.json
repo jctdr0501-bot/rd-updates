@@ -1,25 +1,25 @@
 {
-  "file": "pkg-d50f9e5b094bc47c.enc",
-  "notes": "修每幾秒閃Windows Terminal視窗：主機改不建主控台、子程序全隱藏、防重拉循環；串流/音訊/權限未動",
+  "file": "pkg-292317ba8a7c851e.enc",
+  "notes": "修更新中主機重啟後不會自動重新連線：持續退避重試並顯示次數、連線逾時自動重試、登入失效顯示登入框；串流/音訊/權限未動",
   "parts": [
     {
-      "file": "pkg-d50f9e5b094bc47c.enc.part01",
-      "sha256": "e67230b1e107ef15fe5d0c3b49b69c0929d4c859313f583514b08750bb732f15",
+      "file": "pkg-292317ba8a7c851e.enc.part01",
+      "sha256": "5dbcaf9aa035632860032ba5539226107bf14d01cd47d0c0a80e358894f701d2",
       "size": 16777216
     },
     {
-      "file": "pkg-d50f9e5b094bc47c.enc.part02",
-      "sha256": "7ec72b219b3210886add147d75dc50d30b3aa74e19153c0b1cff48c781806346",
+      "file": "pkg-292317ba8a7c851e.enc.part02",
+      "sha256": "bce6d4207f2265b0f0c4d6c93d70987d49866fc0b325de2e9df891da224d4dec",
       "size": 16777216
     },
     {
-      "file": "pkg-d50f9e5b094bc47c.enc.part03",
-      "sha256": "5124df1034236320c998cde00b90f6c24a1721f9f695eb9e5d63d3bfd8648213",
-      "size": 11808205
+      "file": "pkg-292317ba8a7c851e.enc.part03",
+      "sha256": "8f239793f4d7bd2bacdeb6ba1fe789a69e28e896630534c6998697bf7805ad0f",
+      "size": 11806171
     }
   ],
-  "sha256": "97ab88063790ec2d097dbfa657fb01330fd82c5bad1c2eea0aa7007309b2484d",
-  "signature": "ZW5fNiqhUzKtvSQRIi9bXMDEWsYM0V6O/KHSaKpUFouZDsg6IKV1UHNc1E+9isvhQVBfU0FJRBvHrDdJcWJCDQ==",
-  "size": 45362637,
-  "version": "1.6.5"
+  "sha256": "072258206976e5c061ae5627266dc4aebb8a3282f1e26c6e1712fe84b143e6b1",
+  "signature": "r0I6TKTlp2+GuJgKNgc9COOhBLBmXXWGjwfqWBsyGgcDzSZE9uqQY50p1OmzKy5QclVa4d9O5ULZqLS8wUvFBw==",
+  "size": 45360603,
+  "version": "1.6.6"
 }
