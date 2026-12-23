@@ -1,25 +1,25 @@
 {
-  "file": "pkg-292317ba8a7c851e.enc",
-  "notes": "修更新中主機重啟後不會自動重新連線：持續退避重試並顯示次數、連線逾時自動重試、登入失效顯示登入框；串流/音訊/權限未動",
+  "file": "pkg-df611f20a374e873.enc",
+  "notes": "手型游標重繪：食指靠左、拇指伸出、三指彎曲分節，不再像比中指",
   "parts": [
     {
-      "file": "pkg-292317ba8a7c851e.enc.part01",
-      "sha256": "5dbcaf9aa035632860032ba5539226107bf14d01cd47d0c0a80e358894f701d2",
+      "file": "pkg-df611f20a374e873.enc.part01",
+      "sha256": "e38bdbf708c30db42c08a7b991f9adb74ea45f3eb36570cf45fefd562bc0c238",
       "size": 16777216
     },
     {
-      "file": "pkg-292317ba8a7c851e.enc.part02",
-      "sha256": "bce6d4207f2265b0f0c4d6c93d70987d49866fc0b325de2e9df891da224d4dec",
+      "file": "pkg-df611f20a374e873.enc.part02",
+      "sha256": "5acecccb9c5e198adf31e8a2207791685d0457089808b3844842a611f8dafe12",
       "size": 16777216
     },
     {
-      "file": "pkg-292317ba8a7c851e.enc.part03",
-      "sha256": "8f239793f4d7bd2bacdeb6ba1fe789a69e28e896630534c6998697bf7805ad0f",
-      "size": 11806171
+      "file": "pkg-df611f20a374e873.enc.part03",
+      "sha256": "4d81a8b648633820474b9f4ffb0bebb482278b2057ce6c70c05ff148d3110e67",
+      "size": 11993903
     }
   ],
-  "sha256": "072258206976e5c061ae5627266dc4aebb8a3282f1e26c6e1712fe84b143e6b1",
-  "signature": "r0I6TKTlp2+GuJgKNgc9COOhBLBmXXWGjwfqWBsyGgcDzSZE9uqQY50p1OmzKy5QclVa4d9O5ULZqLS8wUvFBw==",
-  "size": 45360603,
-  "version": "1.6.6"
+  "sha256": "66fb020786e1b58f52075fb10403e9e0beb07ea7249eacbc6b2de8b64f9539f4",
+  "signature": "HOyW00FMwzrKRes2pZHTqe+C9s/sgl+eqTmxnEa8Nb+kf25khFUqZuoMiJm/4BKauwpMAaaF0f9w7PtM6PWsBw==",
+  "size": 45548335,
+  "version": "1.6.7"
 }
