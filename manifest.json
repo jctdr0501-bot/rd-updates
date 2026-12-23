@@ -1,25 +1,25 @@
 {
-  "file": "pkg-085ea802848a0fbe.enc",
-  "notes": "權限+亂碼修正：一般權限自動複製到排程目標以最高權限啟動免UAC、錯誤白話不亂碼、bat純ASCII+CRLF、固定檔名RemoteDesktopHost.exe自遷移，串流/音訊未動",
+  "file": "pkg-229e6a87d12de833.enc",
+  "notes": "Ctrl/Shift按鈕改橫向底部一排半透明、窄螢幕兩排，不擋畫面；串流/音訊/權限未動",
   "parts": [
     {
-      "file": "pkg-085ea802848a0fbe.enc.part01",
-      "sha256": "6d332c349915fad5dd97d7ff3e2899c53fd651c73063db4742e9644e098f37f2",
+      "file": "pkg-229e6a87d12de833.enc.part01",
+      "sha256": "1aa6e021a58e0515c88b75a7898630a83f9d7357caa62b4f1e853c0ace6a6720",
       "size": 16777216
     },
     {
-      "file": "pkg-085ea802848a0fbe.enc.part02",
-      "sha256": "8c3a6e9a7db08efc7e2ba49bd337a4b09b5afe9446c7101a162464e508398a3d",
+      "file": "pkg-229e6a87d12de833.enc.part02",
+      "sha256": "3382feb65909a20529a905f8a2cb32bd2965411ee37a073299b9a86affd021a6",
       "size": 16777216
     },
     {
-      "file": "pkg-085ea802848a0fbe.enc.part03",
-      "sha256": "d39858ddfbdb23146a1927e4e6e39fb5febedc54092bb6eecac669fc119095a7",
-      "size": 11956381
+      "file": "pkg-229e6a87d12de833.enc.part03",
+      "sha256": "4722bd93e1ada48f8676a85065eeb3ca298b9eddf1563f7b3bf233ecad827619",
+      "size": 11804481
     }
   ],
-  "sha256": "015a827c0f0be18f45f7cd82919428596ab7f35f2b174c271637f747f8343a25",
-  "signature": "5Ad+7pWr//Rb60dg3xvzjD7MRd+sN39WudpnReCylQWFXJbgDiWUE7oSFinjeTv5+DbiYLn/NODpxqp8SaVjDQ==",
-  "size": 45510813,
-  "version": "1.6.1"
+  "sha256": "682946f2c708423e7253fe958e573f88dae3663764f21bfd65a2c3275b19a03e",
+  "signature": "hU7NN2wSgPXwFi5KCRfAtVa/3Y2158imxUUzg0xGLZxpgIGNv70XVKZRil7NlYpsU80eqdLqL2by+V8wgucEDw==",
+  "size": 45358913,
+  "version": "1.6.2"
 }
