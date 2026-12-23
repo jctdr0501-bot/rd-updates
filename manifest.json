@@ -1,25 +1,25 @@
 {
-  "file": "pkg-b8893f6fbfecf112.enc",
-  "notes": "修約10秒重連循環+主機最高權限可操作管理員視窗",
+  "file": "pkg-e181f585b5ad76b3.enc",
+  "notes": "游標形狀同步：視窗邊緣縮放符號/I型/手型跟電腦一樣，其他未動",
   "parts": [
     {
-      "file": "pkg-b8893f6fbfecf112.enc.part01",
-      "sha256": "fd0d29ce4cd12e981ca9e562de02c8bbf058d3cee9d90070a9446991be2c5bfc",
+      "file": "pkg-e181f585b5ad76b3.enc.part01",
+      "sha256": "9a89bb20525c7c85783696c06adf313ea4c14ae884a6b5b85f804d1afc318106",
       "size": 16777216
     },
     {
-      "file": "pkg-b8893f6fbfecf112.enc.part02",
-      "sha256": "a9c5b5c2daf77f1a83041d7c2300a70b0858abfc802f4ae9ac5089b252f5c50d",
+      "file": "pkg-e181f585b5ad76b3.enc.part02",
+      "sha256": "dea547a1f4ccd5a91a629b0612dd66cf257c9daac411599713a66bfebb24fcfe",
       "size": 16777216
     },
     {
-      "file": "pkg-b8893f6fbfecf112.enc.part03",
-      "sha256": "01b097f95620531fa69c3953a4dcaeac81ff0edbb737d88216f5efb990438121",
-      "size": 11937204
+      "file": "pkg-e181f585b5ad76b3.enc.part03",
+      "sha256": "309a1aca47d7d7612f3bd5d61cc9aeee524b85ecd4bc3219b7da47350d4e5e40",
+      "size": 11940304
     }
   ],
-  "sha256": "d11c875d4bca3f78a74b53c3a2e0ccb7eb2cd6973dba21b9e578469959dd9c5f",
-  "signature": "A0iHHSLE5CCSPyfR5LIAFIUKAGEx68wR7VKjHLtlXJITurSx9ixdzuD4dFHhV+2B8H6D0MPDj43Z5LgBh1oNBw==",
-  "size": 45491636,
-  "version": "1.5.7"
+  "sha256": "14ddc402ba2d08b0bf165d650fab4bb0f3dab389e27b179a5e2c5d89d497ba3f",
+  "signature": "fRjDGoZNyNNw5ojxV4EDCex8Cdfkgrj+KM5RuAcnytHXxAy3Xy1HcCfN9G+3OQq0ozYLfpd577UjLLgimK7GCg==",
+  "size": 45494736,
+  "version": "1.5.8"
 }
