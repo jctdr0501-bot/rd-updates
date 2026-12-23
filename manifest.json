@@ -1,25 +1,25 @@
 {
-  "file": "pkg-229e6a87d12de833.enc",
-  "notes": "Ctrl/Shift按鈕改橫向底部一排半透明、窄螢幕兩排，不擋畫面；串流/音訊/權限未動",
+  "file": "pkg-4c5ce80968aed8e1.enc",
+  "notes": "Ctrl/Shift按鈕組加展開/收起：預設收起只剩底部小按鍵，要用點展開橫向組、再點收起，不擋畫面；狀態記住、收起自動放開。串流/音訊/權限未動",
   "parts": [
     {
-      "file": "pkg-229e6a87d12de833.enc.part01",
-      "sha256": "1aa6e021a58e0515c88b75a7898630a83f9d7357caa62b4f1e853c0ace6a6720",
+      "file": "pkg-4c5ce80968aed8e1.enc.part01",
+      "sha256": "b48395f18732a1392a7b33a055ca06ca4013b53046810243fc49aafee19b6cf4",
       "size": 16777216
     },
     {
-      "file": "pkg-229e6a87d12de833.enc.part02",
-      "sha256": "3382feb65909a20529a905f8a2cb32bd2965411ee37a073299b9a86affd021a6",
+      "file": "pkg-4c5ce80968aed8e1.enc.part02",
+      "sha256": "dabd8d6453bd56796b6cb65441a278c39f8595741effcb163defc217b159f738",
       "size": 16777216
     },
     {
-      "file": "pkg-229e6a87d12de833.enc.part03",
-      "sha256": "4722bd93e1ada48f8676a85065eeb3ca298b9eddf1563f7b3bf233ecad827619",
-      "size": 11804481
+      "file": "pkg-4c5ce80968aed8e1.enc.part03",
+      "sha256": "d59f76faba52838ca8c644704717930bc4af7106d17397808ad12a1ca39ade96",
+      "size": 11989761
     }
   ],
-  "sha256": "682946f2c708423e7253fe958e573f88dae3663764f21bfd65a2c3275b19a03e",
-  "signature": "hU7NN2wSgPXwFi5KCRfAtVa/3Y2158imxUUzg0xGLZxpgIGNv70XVKZRil7NlYpsU80eqdLqL2by+V8wgucEDw==",
-  "size": 45358913,
-  "version": "1.6.2"
+  "sha256": "28480999df212767cfc7fdbb4cbef8b9a226b6c79564fe567d8fb1b465f84642",
+  "signature": "JHM/xKZPOEZUX98+kCAz5JTfvAVIQcC8OutjzjX1jfT6c/SSXSOfq5epS6q6DuahOt86aeQMUMbyRXcSMwfqAg==",
+  "size": 45544193,
+  "version": "1.6.3"
 }
