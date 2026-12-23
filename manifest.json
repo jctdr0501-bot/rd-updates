@@ -1,25 +1,25 @@
 {
-  "file": "pkg-622f6635c86ba898.enc",
-  "notes": "修跟隨游標記不住（初始化巢狀bug）；Ctrl小按鍵可拖曳自由移動記住位置",
+  "file": "pkg-d50f9e5b094bc47c.enc",
+  "notes": "修每幾秒閃Windows Terminal視窗：主機改不建主控台、子程序全隱藏、防重拉循環；串流/音訊/權限未動",
   "parts": [
     {
-      "file": "pkg-622f6635c86ba898.enc.part01",
-      "sha256": "34284706853c1bd4d97fa3b213b375f8cf2a839d534c17103085253458d45b61",
+      "file": "pkg-d50f9e5b094bc47c.enc.part01",
+      "sha256": "e67230b1e107ef15fe5d0c3b49b69c0929d4c859313f583514b08750bb732f15",
       "size": 16777216
     },
     {
-      "file": "pkg-622f6635c86ba898.enc.part02",
-      "sha256": "7d9b3941f0cf33bdb838cc6aad09972b8c078f1ee687ffc1f9a8ce568b457317",
+      "file": "pkg-d50f9e5b094bc47c.enc.part02",
+      "sha256": "7ec72b219b3210886add147d75dc50d30b3aa74e19153c0b1cff48c781806346",
       "size": 16777216
     },
     {
-      "file": "pkg-622f6635c86ba898.enc.part03",
-      "sha256": "f09515e53fbaec608e8e927698cad2ecc7c08e49acbd9b5832f6a4d63c852277",
-      "size": 11960083
+      "file": "pkg-d50f9e5b094bc47c.enc.part03",
+      "sha256": "5124df1034236320c998cde00b90f6c24a1721f9f695eb9e5d63d3bfd8648213",
+      "size": 11808205
     }
   ],
-  "sha256": "c2f72a0379f093b6972794db42a3274d2019cdc34542094337b910056806ac12",
-  "signature": "egcb5IA67aixfJ/WC1e3UbfQYKqopt63vSwOuo5hJBxnmN7ZO4S0wIgP0y1QyHQTPdMs63PiFhGnODfHyCIHBg==",
-  "size": 45514515,
-  "version": "1.6.4"
+  "sha256": "97ab88063790ec2d097dbfa657fb01330fd82c5bad1c2eea0aa7007309b2484d",
+  "signature": "ZW5fNiqhUzKtvSQRIi9bXMDEWsYM0V6O/KHSaKpUFouZDsg6IKV1UHNc1E+9isvhQVBfU0FJRBvHrDdJcWJCDQ==",
+  "size": 45362637,
+  "version": "1.6.5"
 }
