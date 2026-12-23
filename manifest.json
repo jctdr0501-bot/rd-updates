@@ -1,25 +1,25 @@
 {
-  "file": "pkg-bae13427bca57e9d.enc",
-  "notes": "主機權限自檢自修：掉到一般權限自動修排程以最高權限重啟，面板/數據列顯示權限，Install先問再提升，跟隨游標設定記住；串流音訊未動",
+  "file": "pkg-01fb268dd0a82070.enc",
+  "notes": "Ctrl/Shift按鈕+Ctrl+C/V/X/A/Z一鍵組合，可隱藏記住，串流/音訊未動",
   "parts": [
     {
-      "file": "pkg-bae13427bca57e9d.enc.part01",
-      "sha256": "33ec08829742fbcdddf72cbc2ba77e2c4106714862c6c14f734b6bcedaf9b084",
+      "file": "pkg-01fb268dd0a82070.enc.part01",
+      "sha256": "e55a3102c57fee56c18d5619ebc898109fc60e769c16ad23d608ba28d6a95a3e",
       "size": 16777216
     },
     {
-      "file": "pkg-bae13427bca57e9d.enc.part02",
-      "sha256": "50013909ead1a4a905b78e99a88fa89d8c4241312bbd4d86a20839631de421f7",
+      "file": "pkg-01fb268dd0a82070.enc.part02",
+      "sha256": "127f615a08dec7dd3b5d220a78b1fb728c5d9aa68db1f85d0b384f0baefc5474",
       "size": 16777216
     },
     {
-      "file": "pkg-bae13427bca57e9d.enc.part03",
-      "sha256": "ca033f2bc2c23c8ec479ddeed169cedfbb6d8ae582a3793964c1a1bb1506d040",
-      "size": 11976091
+      "file": "pkg-01fb268dd0a82070.enc.part03",
+      "sha256": "d6b0088ec4e9bb11786d503c0a09a22ccfff4a9a54881e078771b2dcdcf8cd36",
+      "size": 11981781
     }
   ],
-  "sha256": "f0992caceb18e6857cc7593db99d142a6f6e35afd554fb3bc8f6ff40e2ce32dc",
-  "signature": "/OIy7b+KtFkJEw5jj2FIaXk4iait7KiLN3JEDrRb9+LkpNUH0o9RKsAZSAuvEJ49DgPOFUGwijoUMQms4UirDA==",
-  "size": 45530523,
-  "version": "1.5.9"
+  "sha256": "b99a75b9330b92a086ea40c5cd1673f0d435e97e81c90b5fd2e5f5016ba9a784",
+  "signature": "cTxBVbt5pvNz81gpwvrBZV2w+f89622Hu6+Kctx3RFsAXZLE4RUBGwoWvGQim7ZHYgsYHaKhlQB1MXakhBM/Ag==",
+  "size": 45536213,
+  "version": "1.6.0"
 }
