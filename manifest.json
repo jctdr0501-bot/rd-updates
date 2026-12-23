@@ -1,25 +1,25 @@
 {
-  "file": "pkg-4c5ce80968aed8e1.enc",
-  "notes": "Ctrl/Shift按鈕組加展開/收起：預設收起只剩底部小按鍵，要用點展開橫向組、再點收起，不擋畫面；狀態記住、收起自動放開。串流/音訊/權限未動",
+  "file": "pkg-622f6635c86ba898.enc",
+  "notes": "修跟隨游標記不住（初始化巢狀bug）；Ctrl小按鍵可拖曳自由移動記住位置",
   "parts": [
     {
-      "file": "pkg-4c5ce80968aed8e1.enc.part01",
-      "sha256": "b48395f18732a1392a7b33a055ca06ca4013b53046810243fc49aafee19b6cf4",
+      "file": "pkg-622f6635c86ba898.enc.part01",
+      "sha256": "34284706853c1bd4d97fa3b213b375f8cf2a839d534c17103085253458d45b61",
       "size": 16777216
     },
     {
-      "file": "pkg-4c5ce80968aed8e1.enc.part02",
-      "sha256": "dabd8d6453bd56796b6cb65441a278c39f8595741effcb163defc217b159f738",
+      "file": "pkg-622f6635c86ba898.enc.part02",
+      "sha256": "7d9b3941f0cf33bdb838cc6aad09972b8c078f1ee687ffc1f9a8ce568b457317",
       "size": 16777216
     },
     {
-      "file": "pkg-4c5ce80968aed8e1.enc.part03",
-      "sha256": "d59f76faba52838ca8c644704717930bc4af7106d17397808ad12a1ca39ade96",
-      "size": 11989761
+      "file": "pkg-622f6635c86ba898.enc.part03",
+      "sha256": "f09515e53fbaec608e8e927698cad2ecc7c08e49acbd9b5832f6a4d63c852277",
+      "size": 11960083
     }
   ],
-  "sha256": "28480999df212767cfc7fdbb4cbef8b9a226b6c79564fe567d8fb1b465f84642",
-  "signature": "JHM/xKZPOEZUX98+kCAz5JTfvAVIQcC8OutjzjX1jfT6c/SSXSOfq5epS6q6DuahOt86aeQMUMbyRXcSMwfqAg==",
-  "size": 45544193,
-  "version": "1.6.3"
+  "sha256": "c2f72a0379f093b6972794db42a3274d2019cdc34542094337b910056806ac12",
+  "signature": "egcb5IA67aixfJ/WC1e3UbfQYKqopt63vSwOuo5hJBxnmN7ZO4S0wIgP0y1QyHQTPdMs63PiFhGnODfHyCIHBg==",
+  "size": 45514515,
+  "version": "1.6.4"
 }
