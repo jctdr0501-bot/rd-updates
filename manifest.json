@@ -1,25 +1,25 @@
 {
-  "file": "pkg-2c56ab5c6658d2d5.enc",
-  "notes": "退回1.7.5可用版（編號1.8.0）",
+  "file": "pkg-8273dff4af5bce63.enc",
+  "notes": "v1.10.0 電腦端系統匣+設定視窗、工作管理員名稱修復",
   "parts": [
     {
-      "file": "pkg-2c56ab5c6658d2d5.enc.part01",
-      "sha256": "986bc64df53939abf1c5e592bcc2bd170524a5cfdf80f7b21c3fadeb1c6f3df4",
+      "file": "pkg-8273dff4af5bce63.enc.part01",
+      "sha256": "fb19cb89009df18f2661c826e98bc7e0dc68eb1e6b4775ba207d2a77ff79c131",
       "size": 16777216
     },
     {
-      "file": "pkg-2c56ab5c6658d2d5.enc.part02",
-      "sha256": "4ec8312083fa483c67083faa567573053357e4d6f1f8cd497506b63c531e9493",
+      "file": "pkg-8273dff4af5bce63.enc.part02",
+      "sha256": "6ce236c2c1afa951c8b27fd7576364f9faf3b270873ad6c2f04fb051bda268d8",
       "size": 16777216
     },
     {
-      "file": "pkg-2c56ab5c6658d2d5.enc.part03",
-      "sha256": "45eb2b16ddf5226082ca3f5e526f16f12504ee53d28331144a66381ca7c8b22a",
-      "size": 12028173
+      "file": "pkg-8273dff4af5bce63.enc.part03",
+      "sha256": "f1b1ae90334e94782422088ea8122b1846c388e6a27f7af2f61602f367506565",
+      "size": 12115307
     }
   ],
-  "sha256": "0b90f6d2842473378f9082bad4eb6c3e1b04bab2025b464ad067a4888e1d4c51",
-  "signature": "UDh16xd1Pza+6durYhGlTULZ3bW4P/kSRoGftJ5nem1dqPKvI8yasoh2/zJHdrM0vZJYJM5mVVuguTlKtNf1AA==",
-  "size": 45582605,
-  "version": "1.8.0"
+  "sha256": "67f8e316eea24a2e486fd48a8c5e7233897bbe84c5f6f58c4bf228779c21c578",
+  "signature": "5HjT0+H9YARngNXZeRXTgQdEGMLwrSit9hnjs3t+KhXI7UWOn+topAAypPKf1cRbylFkklMt3uQIRFoCvWfMBQ==",
+  "size": 45669739,
+  "version": "1.10.0"
 }
