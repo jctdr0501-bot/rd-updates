@@ -1,25 +1,25 @@
 {
-  "file": "pkg-df611f20a374e873.enc",
-  "notes": "手型游標重繪：食指靠左、拇指伸出、三指彎曲分節，不再像比中指",
+  "file": "pkg-3ad4d8e0f753b92d.enc",
+  "notes": "真 Windows 游標：主機擷取實際游標圖、透明底無底色、熱點正確、大小等比例；擷取失敗退舊圖示。串流/音訊/輸入未動",
   "parts": [
     {
-      "file": "pkg-df611f20a374e873.enc.part01",
-      "sha256": "e38bdbf708c30db42c08a7b991f9adb74ea45f3eb36570cf45fefd562bc0c238",
+      "file": "pkg-3ad4d8e0f753b92d.enc.part01",
+      "sha256": "8a84a3b03769e40ddf4d49352a24510fcdf8e6a4b045eb53aeba89d6c7ffb168",
       "size": 16777216
     },
     {
-      "file": "pkg-df611f20a374e873.enc.part02",
-      "sha256": "5acecccb9c5e198adf31e8a2207791685d0457089808b3844842a611f8dafe12",
+      "file": "pkg-3ad4d8e0f753b92d.enc.part02",
+      "sha256": "ce7c2a8051b1425a58f7fa92b1a3505555f71c5ff531ec68cb8d1b78604fd455",
       "size": 16777216
     },
     {
-      "file": "pkg-df611f20a374e873.enc.part03",
-      "sha256": "4d81a8b648633820474b9f4ffb0bebb482278b2057ce6c70c05ff148d3110e67",
-      "size": 11993903
+      "file": "pkg-3ad4d8e0f753b92d.enc.part03",
+      "sha256": "4e63d7f1ba38dd7b16fe7d9587c84b7973a9c6043770dfd0c2faa0950bfd420f",
+      "size": 11862508
     }
   ],
-  "sha256": "66fb020786e1b58f52075fb10403e9e0beb07ea7249eacbc6b2de8b64f9539f4",
-  "signature": "HOyW00FMwzrKRes2pZHTqe+C9s/sgl+eqTmxnEa8Nb+kf25khFUqZuoMiJm/4BKauwpMAaaF0f9w7PtM6PWsBw==",
-  "size": 45548335,
-  "version": "1.6.7"
+  "sha256": "f06b8296b4e2d6a828bb0e6a246f6e0e545f91f03c8a556a8b401b9369c8505e",
+  "signature": "pxSQCYjHYxFJbRBTh8hZOcNzcTUzjlOlCOOQDL8B5UiejFObNj2EBnkYsXna2ttgUPBSQP3Fi9QfbZvmX22bDw==",
+  "size": 45416940,
+  "version": "1.7.0"
 }
