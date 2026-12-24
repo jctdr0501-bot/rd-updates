@@ -1,25 +1,25 @@
 {
-  "file": "pkg-96332538ba77c816.enc",
-  "notes": "v1.7.8 登入第二顆TDZ緊急修正：iPad Safari play()不回Promise弄死初始化、全域狀態宣告前移、真實DOM載入測試門檻。音訊/串流未動",
+  "file": "pkg-66170ef2b044ee2f.enc",
+  "notes": "退回1.7.5可用版",
   "parts": [
     {
-      "file": "pkg-96332538ba77c816.enc.part01",
-      "sha256": "07d79ddad4e3fa853dc8581f5bece2154ae1e295dba4c331a1a2bfbd2ba1ef74",
+      "file": "pkg-66170ef2b044ee2f.enc.part01",
+      "sha256": "0d976cc6d06fbd75747a8dac6ce4f99dbe2d3c2b3018e1b7f2567e9d8187c05b",
       "size": 16777216
     },
     {
-      "file": "pkg-96332538ba77c816.enc.part02",
-      "sha256": "462a7128e38c434b5492a75352e347a28e34f4f9c98bd7ac31d888638d2b1ab2",
+      "file": "pkg-66170ef2b044ee2f.enc.part02",
+      "sha256": "e1fb1ce0abfb6f3cddd55220a2e86c6440a7f9891945223159a36f3193e1a778",
       "size": 16777216
     },
     {
-      "file": "pkg-96332538ba77c816.enc.part03",
-      "sha256": "4c5d781a37e4b3c21ea51b2bb60e6efa11263453f8ef881c45b8ee5172f0907b",
-      "size": 12038003
+      "file": "pkg-66170ef2b044ee2f.enc.part03",
+      "sha256": "d679cec2a8efdd46ce0d59e3f4a1c9227bd553d04013a2b88c1faf2bed99396c",
+      "size": 12059458
     }
   ],
-  "sha256": "7d6e0b32607ac1357e403055c461c7e8be3f395601490728091d46d52e9233f1",
-  "signature": "UOghMpfEo9Hr7hmzcw7ZX5FRBlLeu+oRZuGIgBNKziZGS8UDl794wE+emKMEkFI4vd9aUkKDYd2+Y+Rw3wP3CA==",
-  "size": 45592435,
-  "version": "1.7.8"
+  "sha256": "0b3cd908d9daf15b47905ec13da5253327371fb238c993ad0dc9ed04961bd057",
+  "signature": "UAdMtBU5c3ibwAfqH1OWHYyrt80pqT3pGFv2UqK+Xd3ZQ10nL+bEvPhDcO7lAl7nuvoh5GsKWW8+Zo44r2ZdDg==",
+  "size": 45613890,
+  "version": "1.7.9"
 }
