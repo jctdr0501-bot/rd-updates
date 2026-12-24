@@ -1,25 +1,25 @@
 {
-  "file": "pkg-26b9c7a61db95155.enc",
-  "notes": "卡住半秒修正：拿掉嚴格送幀pacing與fps扣幀濾鏡，停頓後直接跳最新畫面；數據列加佇列/停頓診斷",
+  "file": "pkg-e931063b016aa0c0.enc",
+  "notes": "畫質套用修正：多裝置共用管線降品質立即套用（720p/碼率/FPS）、選單自動套用、未生效提示與品質來源裝置顯示；自適應抖動緩衝＋手機合成優化與硬解/顯示fps診斷",
   "parts": [
     {
-      "file": "pkg-26b9c7a61db95155.enc.part01",
-      "sha256": "e86d6e6de765dec9c62bb480e084accabaab332a98e5f7255ef6ca709e7d1c7c",
+      "file": "pkg-e931063b016aa0c0.enc.part01",
+      "sha256": "a27c0fb5d10494ba16d27d19153660ce9550eee9a238c8e7dec7bd7e222ec696",
       "size": 16777216
     },
     {
-      "file": "pkg-26b9c7a61db95155.enc.part02",
-      "sha256": "51034fa74a48ef9190eff2f15ddc0483ef8b06816a3e210a3d935333c8d36cc6",
+      "file": "pkg-e931063b016aa0c0.enc.part02",
+      "sha256": "c3f932f53a717ab51714bbdb0bd08f7d8914b28569c3230eaa843a0a45355d8c",
       "size": 16777216
     },
     {
-      "file": "pkg-26b9c7a61db95155.enc.part03",
-      "sha256": "43d00ff49a8ae5e173d3d17aff47cbf3a0a0e6966f2fff718d0b019c57f77082",
-      "size": 12055483
+      "file": "pkg-e931063b016aa0c0.enc.part03",
+      "sha256": "b834eba8792fe15b3d62843494ac834900d363e1fb05bba361750f5a4d6bbb88",
+      "size": 12059458
     }
   ],
-  "sha256": "b5bddfb14deea29820aad16359da8e64461f811899cd68f72f0a1035517e24a1",
-  "signature": "w1cWmVOynj17TvYGyZOkRKPvS2cWZ8js218Nn04uRiLvFvFO0T6uQfXkJBv28tC9e5XLtRX4uXrxUDYcPOTZAg==",
-  "size": 45609915,
-  "version": "1.7.4"
+  "sha256": "176e0f3dc080d7a47e4825b185da2145453b0f2d3d70f98843958078c149381d",
+  "signature": "7XmxF3cgdg34enXW+lVQaAuUSVxW2s9SH0Ymm0VTURW67+6kqiNh53U4oMFN60O07OQBM8bCAwXCRTKdFJ/JBQ==",
+  "size": 45613890,
+  "version": "1.7.5"
 }
