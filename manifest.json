@@ -1,25 +1,25 @@
 {
-  "file": "pkg-638893545d29bb82.enc",
-  "notes": "跟隨游標面板快捷鈕：面板第一層拖曳鎖定旁並排「跟隨游標」大按鈕，點一下開/關，開亮藍關暗色，與畫面與滑鼠開關同步記住。其他未動",
+  "file": "pkg-9b8ffa557d7b6b15.enc",
+  "notes": "面板滑桿防誤觸：下滑經過位元率/靈敏度/音量滑桿不改值、左右拖才改；自訂畫質可收合、預設收起顯示目前值",
   "parts": [
     {
-      "file": "pkg-638893545d29bb82.enc.part01",
-      "sha256": "18d5829698d8d13f53e4a5aa3a454d24c691ac81085b2bcfb47f7e7247405687",
+      "file": "pkg-9b8ffa557d7b6b15.enc.part01",
+      "sha256": "f2ac55536bbe004f3c8ee9514a4dacb2afab1e4522e3e6141073dc6759b23c53",
       "size": 16777216
     },
     {
-      "file": "pkg-638893545d29bb82.enc.part02",
-      "sha256": "caa691a634e65d2fdd44fc027d68134e5eae4b3638b1c016abebd280ecdea251",
+      "file": "pkg-9b8ffa557d7b6b15.enc.part02",
+      "sha256": "ae25f77e66b0f1aa712dea1780439935ee8c5f6a6eabd53c228bf3fddfa35940",
       "size": 16777216
     },
     {
-      "file": "pkg-638893545d29bb82.enc.part03",
-      "sha256": "4c2cbc11655a4e75ab43533ca294454c27d012a704e91cd8b062b80e670463cd",
-      "size": 11864077
+      "file": "pkg-9b8ffa557d7b6b15.enc.part03",
+      "sha256": "7841849f00d7dcc8b160203a14543b1027152237c7efd73d426db92cbd6774db",
+      "size": 11867778
     }
   ],
-  "sha256": "abeccd968500c6bf1774f74305182c3a8f32fee4cedae6404209790d759d867f",
-  "signature": "/ZXtYbNkVsF9WJZEtBq6A6yuXnEyxQosbxk+5rkt+WtcLzdmUo58lzhobq0i2HXKlAx9pkrI9fvUdRMVyB/IDQ==",
-  "size": 45418509,
-  "version": "1.7.1"
+  "sha256": "0d437c7bdde8775431d0187114cb9626dbda24bbc97c00f56ff1acf79f7d9e86",
+  "signature": "0TzCeq9mCJdfckhwpDOJr5fHjnGT9m0DpWBVHHWn2ZidrmDMnKHGI7SrxO1ehZBqWxcOf/lDQRivwPhBY2yJCA==",
+  "size": 45422210,
+  "version": "1.7.2"
 }
