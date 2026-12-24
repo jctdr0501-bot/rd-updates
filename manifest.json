@@ -1,25 +1,25 @@
 {
-  "file": "pkg-8273dff4af5bce63.enc",
-  "notes": "v1.10.0 電腦端系統匣+設定視窗、工作管理員名稱修復",
+  "file": "pkg-2012777693f967d2.enc",
+  "notes": "v1.10.1 修電腦端設定視窗沒有回應/系統匣沒反應、深色版面、桌面捷徑正式圖示自動修復",
   "parts": [
     {
-      "file": "pkg-8273dff4af5bce63.enc.part01",
-      "sha256": "fb19cb89009df18f2661c826e98bc7e0dc68eb1e6b4775ba207d2a77ff79c131",
+      "file": "pkg-2012777693f967d2.enc.part01",
+      "sha256": "06ebc6a8124c7b50f85bb9cbd28336d74e290f0893bdf23f7a26ac09cba74ba1",
       "size": 16777216
     },
     {
-      "file": "pkg-8273dff4af5bce63.enc.part02",
-      "sha256": "6ce236c2c1afa951c8b27fd7576364f9faf3b270873ad6c2f04fb051bda268d8",
+      "file": "pkg-2012777693f967d2.enc.part02",
+      "sha256": "3900a2c64107e3c4c3459350ee5cbff1f521407425e9623cce4e4622116f3e50",
       "size": 16777216
     },
     {
-      "file": "pkg-8273dff4af5bce63.enc.part03",
-      "sha256": "f1b1ae90334e94782422088ea8122b1846c388e6a27f7af2f61602f367506565",
-      "size": 12115307
+      "file": "pkg-2012777693f967d2.enc.part03",
+      "sha256": "9f2cb70848302e3c17232e029a4d88ddbd679db5815c87a741fbd8d18261b2ce",
+      "size": 12147316
     }
   ],
-  "sha256": "67f8e316eea24a2e486fd48a8c5e7233897bbe84c5f6f58c4bf228779c21c578",
-  "signature": "5HjT0+H9YARngNXZeRXTgQdEGMLwrSit9hnjs3t+KhXI7UWOn+topAAypPKf1cRbylFkklMt3uQIRFoCvWfMBQ==",
-  "size": 45669739,
-  "version": "1.10.0"
+  "sha256": "da554d7f9ea7765e092dd1fe0bdbb27c74ffdbf5ea73071fb103f5e20b7b60b0",
+  "signature": "+UiFYavgzWcdAR2qqtZESX3uNqNgEZ+2HyP8zhHegmd8trADg+4EzFoNY/NSqaO7YixzidlhZd2zagaIc4wcBQ==",
+  "size": 45701748,
+  "version": "1.10.1"
 }
