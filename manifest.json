@@ -1,25 +1,25 @@
 {
-  "file": "pkg-66170ef2b044ee2f.enc",
-  "notes": "退回1.7.5可用版",
+  "file": "pkg-2c56ab5c6658d2d5.enc",
+  "notes": "退回1.7.5可用版（編號1.8.0）",
   "parts": [
     {
-      "file": "pkg-66170ef2b044ee2f.enc.part01",
-      "sha256": "0d976cc6d06fbd75747a8dac6ce4f99dbe2d3c2b3018e1b7f2567e9d8187c05b",
+      "file": "pkg-2c56ab5c6658d2d5.enc.part01",
+      "sha256": "986bc64df53939abf1c5e592bcc2bd170524a5cfdf80f7b21c3fadeb1c6f3df4",
       "size": 16777216
     },
     {
-      "file": "pkg-66170ef2b044ee2f.enc.part02",
-      "sha256": "e1fb1ce0abfb6f3cddd55220a2e86c6440a7f9891945223159a36f3193e1a778",
+      "file": "pkg-2c56ab5c6658d2d5.enc.part02",
+      "sha256": "4ec8312083fa483c67083faa567573053357e4d6f1f8cd497506b63c531e9493",
       "size": 16777216
     },
     {
-      "file": "pkg-66170ef2b044ee2f.enc.part03",
-      "sha256": "d679cec2a8efdd46ce0d59e3f4a1c9227bd553d04013a2b88c1faf2bed99396c",
-      "size": 12059458
+      "file": "pkg-2c56ab5c6658d2d5.enc.part03",
+      "sha256": "45eb2b16ddf5226082ca3f5e526f16f12504ee53d28331144a66381ca7c8b22a",
+      "size": 12028173
     }
   ],
-  "sha256": "0b3cd908d9daf15b47905ec13da5253327371fb238c993ad0dc9ed04961bd057",
-  "signature": "UAdMtBU5c3ibwAfqH1OWHYyrt80pqT3pGFv2UqK+Xd3ZQ10nL+bEvPhDcO7lAl7nuvoh5GsKWW8+Zo44r2ZdDg==",
-  "size": 45613890,
-  "version": "1.7.9"
+  "sha256": "0b90f6d2842473378f9082bad4eb6c3e1b04bab2025b464ad067a4888e1d4c51",
+  "signature": "UDh16xd1Pza+6durYhGlTULZ3bW4P/kSRoGftJ5nem1dqPKvI8yasoh2/zJHdrM0vZJYJM5mVVuguTlKtNf1AA==",
+  "size": 45582605,
+  "version": "1.8.0"
 }
