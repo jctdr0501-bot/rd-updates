@@ -1,25 +1,25 @@
 {
-  "file": "pkg-5dd2fac5a6657439.enc",
-  "notes": "每幾秒卡一下修正：送幀嚴格鎖幀率均勻 pacing 不爆發（不再衝75fps）、擷取 fps 鎖定、關鍵幀間隔4秒+NVENC strict_gop；自訂畫質新增幀率30/45/60預設60記住",
+  "file": "pkg-26b9c7a61db95155.enc",
+  "notes": "卡住半秒修正：拿掉嚴格送幀pacing與fps扣幀濾鏡，停頓後直接跳最新畫面；數據列加佇列/停頓診斷",
   "parts": [
     {
-      "file": "pkg-5dd2fac5a6657439.enc.part01",
-      "sha256": "94681cc74d2bc8d43a5e5f9d989f149b5b5d705df508828e6f09a47f75324d0e",
+      "file": "pkg-26b9c7a61db95155.enc.part01",
+      "sha256": "e86d6e6de765dec9c62bb480e084accabaab332a98e5f7255ef6ca709e7d1c7c",
       "size": 16777216
     },
     {
-      "file": "pkg-5dd2fac5a6657439.enc.part02",
-      "sha256": "f10b73e6fa95dfe891d3e2ab2699ea0e91a831b73851cb9415b7ae314b58cb05",
+      "file": "pkg-26b9c7a61db95155.enc.part02",
+      "sha256": "51034fa74a48ef9190eff2f15ddc0483ef8b06816a3e210a3d935333c8d36cc6",
       "size": 16777216
     },
     {
-      "file": "pkg-5dd2fac5a6657439.enc.part03",
-      "sha256": "5f3f796365b55f5c75c407f6d5ea2fc91507cf99b4ff9f692b8d36dccbd901b1",
-      "size": 11868276
+      "file": "pkg-26b9c7a61db95155.enc.part03",
+      "sha256": "43d00ff49a8ae5e173d3d17aff47cbf3a0a0e6966f2fff718d0b019c57f77082",
+      "size": 12055483
     }
   ],
-  "sha256": "316c14a69f29e923e89f3edf005ca04e76ccc5116dd09080f7bfadf5c8d74c28",
-  "signature": "OYyNlJembjG+rN7Bb76n5J1V0uSUqWPGYHtC7fUVSEaStaHZF2Lnkcp33pDFTAW75XErHV+0u8WkK4avVFAGCw==",
-  "size": 45422708,
-  "version": "1.7.3"
+  "sha256": "b5bddfb14deea29820aad16359da8e64461f811899cd68f72f0a1035517e24a1",
+  "signature": "w1cWmVOynj17TvYGyZOkRKPvS2cWZ8js218Nn04uRiLvFvFO0T6uQfXkJBv28tC9e5XLtRX4uXrxUDYcPOTZAg==",
+  "size": 45609915,
+  "version": "1.7.4"
 }
