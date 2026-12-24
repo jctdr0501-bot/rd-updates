@@ -1,25 +1,25 @@
 {
-  "file": "pkg-3ad4d8e0f753b92d.enc",
-  "notes": "真 Windows 游標：主機擷取實際游標圖、透明底無底色、熱點正確、大小等比例；擷取失敗退舊圖示。串流/音訊/輸入未動",
+  "file": "pkg-638893545d29bb82.enc",
+  "notes": "跟隨游標面板快捷鈕：面板第一層拖曳鎖定旁並排「跟隨游標」大按鈕，點一下開/關，開亮藍關暗色，與畫面與滑鼠開關同步記住。其他未動",
   "parts": [
     {
-      "file": "pkg-3ad4d8e0f753b92d.enc.part01",
-      "sha256": "8a84a3b03769e40ddf4d49352a24510fcdf8e6a4b045eb53aeba89d6c7ffb168",
+      "file": "pkg-638893545d29bb82.enc.part01",
+      "sha256": "18d5829698d8d13f53e4a5aa3a454d24c691ac81085b2bcfb47f7e7247405687",
       "size": 16777216
     },
     {
-      "file": "pkg-3ad4d8e0f753b92d.enc.part02",
-      "sha256": "ce7c2a8051b1425a58f7fa92b1a3505555f71c5ff531ec68cb8d1b78604fd455",
+      "file": "pkg-638893545d29bb82.enc.part02",
+      "sha256": "caa691a634e65d2fdd44fc027d68134e5eae4b3638b1c016abebd280ecdea251",
       "size": 16777216
     },
     {
-      "file": "pkg-3ad4d8e0f753b92d.enc.part03",
-      "sha256": "4e63d7f1ba38dd7b16fe7d9587c84b7973a9c6043770dfd0c2faa0950bfd420f",
-      "size": 11862508
+      "file": "pkg-638893545d29bb82.enc.part03",
+      "sha256": "4c2cbc11655a4e75ab43533ca294454c27d012a704e91cd8b062b80e670463cd",
+      "size": 11864077
     }
   ],
-  "sha256": "f06b8296b4e2d6a828bb0e6a246f6e0e545f91f03c8a556a8b401b9369c8505e",
-  "signature": "pxSQCYjHYxFJbRBTh8hZOcNzcTUzjlOlCOOQDL8B5UiejFObNj2EBnkYsXna2ttgUPBSQP3Fi9QfbZvmX22bDw==",
-  "size": 45416940,
-  "version": "1.7.0"
+  "sha256": "abeccd968500c6bf1774f74305182c3a8f32fee4cedae6404209790d759d867f",
+  "signature": "/ZXtYbNkVsF9WJZEtBq6A6yuXnEyxQosbxk+5rkt+WtcLzdmUo58lzhobq0i2HXKlAx9pkrI9fvUdRMVyB/IDQ==",
+  "size": 45418509,
+  "version": "1.7.1"
 }
