@@ -1,25 +1,25 @@
 {
-  "file": "pkg-9b8ffa557d7b6b15.enc",
-  "notes": "面板滑桿防誤觸：下滑經過位元率/靈敏度/音量滑桿不改值、左右拖才改；自訂畫質可收合、預設收起顯示目前值",
+  "file": "pkg-5dd2fac5a6657439.enc",
+  "notes": "每幾秒卡一下修正：送幀嚴格鎖幀率均勻 pacing 不爆發（不再衝75fps）、擷取 fps 鎖定、關鍵幀間隔4秒+NVENC strict_gop；自訂畫質新增幀率30/45/60預設60記住",
   "parts": [
     {
-      "file": "pkg-9b8ffa557d7b6b15.enc.part01",
-      "sha256": "f2ac55536bbe004f3c8ee9514a4dacb2afab1e4522e3e6141073dc6759b23c53",
+      "file": "pkg-5dd2fac5a6657439.enc.part01",
+      "sha256": "94681cc74d2bc8d43a5e5f9d989f149b5b5d705df508828e6f09a47f75324d0e",
       "size": 16777216
     },
     {
-      "file": "pkg-9b8ffa557d7b6b15.enc.part02",
-      "sha256": "ae25f77e66b0f1aa712dea1780439935ee8c5f6a6eabd53c228bf3fddfa35940",
+      "file": "pkg-5dd2fac5a6657439.enc.part02",
+      "sha256": "f10b73e6fa95dfe891d3e2ab2699ea0e91a831b73851cb9415b7ae314b58cb05",
       "size": 16777216
     },
     {
-      "file": "pkg-9b8ffa557d7b6b15.enc.part03",
-      "sha256": "7841849f00d7dcc8b160203a14543b1027152237c7efd73d426db92cbd6774db",
-      "size": 11867778
+      "file": "pkg-5dd2fac5a6657439.enc.part03",
+      "sha256": "5f3f796365b55f5c75c407f6d5ea2fc91507cf99b4ff9f692b8d36dccbd901b1",
+      "size": 11868276
     }
   ],
-  "sha256": "0d437c7bdde8775431d0187114cb9626dbda24bbc97c00f56ff1acf79f7d9e86",
-  "signature": "0TzCeq9mCJdfckhwpDOJr5fHjnGT9m0DpWBVHHWn2ZidrmDMnKHGI7SrxO1ehZBqWxcOf/lDQRivwPhBY2yJCA==",
-  "size": 45422210,
-  "version": "1.7.2"
+  "sha256": "316c14a69f29e923e89f3edf005ca04e76ccc5116dd09080f7bfadf5c8d74c28",
+  "signature": "OYyNlJembjG+rN7Bb76n5J1V0uSUqWPGYHtC7fUVSEaStaHZF2Lnkcp33pDFTAW75XErHV+0u8WkK4avVFAGCw==",
+  "size": 45422708,
+  "version": "1.7.3"
 }
