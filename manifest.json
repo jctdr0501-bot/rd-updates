@@ -1,25 +1,25 @@
 {
-  "file": "pkg-16b280989276498b.enc",
-  "notes": "v1.7.6 手機顯示丟幀修正+極簡顯示：覆蓋層減負、緩衝目標修正，音訊未動",
+  "file": "pkg-838885bdc18404e7.enc",
+  "notes": "v1.7.7 登入按鈕沒反應緊急修正：連線鈕綁定提前必有回饋、登入頁救援更新、設定檔備份還原免重打密碼",
   "parts": [
     {
-      "file": "pkg-16b280989276498b.enc.part01",
-      "sha256": "0bfea55b562b3f2f81a92e01aa6de4c2b49852f4908a24779ef6cd1a624af026",
+      "file": "pkg-838885bdc18404e7.enc.part01",
+      "sha256": "710b6cdd8ea0bea91ec5a5fe90901c6f8741dd9786b6afb8840834244e112649",
       "size": 16777216
     },
     {
-      "file": "pkg-16b280989276498b.enc.part02",
-      "sha256": "8d70a5428b74f99f4134a79ac1daadd9a92abe96ead014d8dd175f8bff3c6277",
+      "file": "pkg-838885bdc18404e7.enc.part02",
+      "sha256": "042e547e854b5fa7cccc6a7cfc4ea8b29970690191e43368af2abdb889803e4e",
       "size": 16777216
     },
     {
-      "file": "pkg-16b280989276498b.enc.part03",
-      "sha256": "548ffc629440ec2bf24f20dc8cfc807b0b3382ad16bd779885f7f11a2e081270",
-      "size": 11875571
+      "file": "pkg-838885bdc18404e7.enc.part03",
+      "sha256": "5f4aaf7ffcc3716824ae4713617b7e9873d5683badb92ffce364b1b1864173e0",
+      "size": 12037093
     }
   ],
-  "sha256": "9c7e98025bd0769e14738c77d77309ac6a07251de90175ba9e5a35343ab2bba6",
-  "signature": "SLTD56GKiLtUrs2zBn6SxEqz8NarEoFyOEHr9yfVJdwNtsHGk4v+zJc5C7DJa8q69SuHqkOwy0IoDjXnuiBRCQ==",
-  "size": 45430003,
-  "version": "1.7.6"
+  "sha256": "40149a859c3490fe03cad442eef9e7bb917ef91ccce8921376ba8ee95bb9c7c0",
+  "signature": "yxlPe6c/cfWJVEG2XXtNSc0rZE0fKcL/N+p2Ro8XFoi6UYm9HpWebhZrSqt+xsdnMXFtj+1DlmXCz6SnJpNJAw==",
+  "size": 45591525,
+  "version": "1.7.7"
 }
