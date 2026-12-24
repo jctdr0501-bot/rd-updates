@@ -1,25 +1,25 @@
 {
-  "file": "pkg-e931063b016aa0c0.enc",
-  "notes": "畫質套用修正：多裝置共用管線降品質立即套用（720p/碼率/FPS）、選單自動套用、未生效提示與品質來源裝置顯示；自適應抖動緩衝＋手機合成優化與硬解/顯示fps診斷",
+  "file": "pkg-16b280989276498b.enc",
+  "notes": "v1.7.6 手機顯示丟幀修正+極簡顯示：覆蓋層減負、緩衝目標修正，音訊未動",
   "parts": [
     {
-      "file": "pkg-e931063b016aa0c0.enc.part01",
-      "sha256": "a27c0fb5d10494ba16d27d19153660ce9550eee9a238c8e7dec7bd7e222ec696",
+      "file": "pkg-16b280989276498b.enc.part01",
+      "sha256": "0bfea55b562b3f2f81a92e01aa6de4c2b49852f4908a24779ef6cd1a624af026",
       "size": 16777216
     },
     {
-      "file": "pkg-e931063b016aa0c0.enc.part02",
-      "sha256": "c3f932f53a717ab51714bbdb0bd08f7d8914b28569c3230eaa843a0a45355d8c",
+      "file": "pkg-16b280989276498b.enc.part02",
+      "sha256": "8d70a5428b74f99f4134a79ac1daadd9a92abe96ead014d8dd175f8bff3c6277",
       "size": 16777216
     },
     {
-      "file": "pkg-e931063b016aa0c0.enc.part03",
-      "sha256": "b834eba8792fe15b3d62843494ac834900d363e1fb05bba361750f5a4d6bbb88",
-      "size": 12059458
+      "file": "pkg-16b280989276498b.enc.part03",
+      "sha256": "548ffc629440ec2bf24f20dc8cfc807b0b3382ad16bd779885f7f11a2e081270",
+      "size": 11875571
     }
   ],
-  "sha256": "176e0f3dc080d7a47e4825b185da2145453b0f2d3d70f98843958078c149381d",
-  "signature": "7XmxF3cgdg34enXW+lVQaAuUSVxW2s9SH0Ymm0VTURW67+6kqiNh53U4oMFN60O07OQBM8bCAwXCRTKdFJ/JBQ==",
-  "size": 45613890,
-  "version": "1.7.5"
+  "sha256": "9c7e98025bd0769e14738c77d77309ac6a07251de90175ba9e5a35343ab2bba6",
+  "signature": "SLTD56GKiLtUrs2zBn6SxEqz8NarEoFyOEHr9yfVJdwNtsHGk4v+zJc5C7DJa8q69SuHqkOwy0IoDjXnuiBRCQ==",
+  "size": 45430003,
+  "version": "1.7.6"
 }
