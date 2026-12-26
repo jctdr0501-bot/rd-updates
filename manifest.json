@@ -1,25 +1,25 @@
 {
-  "file": "pkg-2012777693f967d2.enc",
-  "notes": "v1.10.1 修電腦端設定視窗沒有回應/系統匣沒反應、深色版面、桌面捷徑正式圖示自動修復",
+  "file": "pkg-f64ee7456859c8cf.enc",
+  "notes": "剪貼簿同文字重送真的寫入並讀回驗證；觸控捲動標籤改清楚",
   "parts": [
     {
-      "file": "pkg-2012777693f967d2.enc.part01",
-      "sha256": "06ebc6a8124c7b50f85bb9cbd28336d74e290f0893bdf23f7a26ac09cba74ba1",
+      "file": "pkg-f64ee7456859c8cf.enc.part01",
+      "sha256": "2172e7129cf5d211a05854b51a310d6ddd8d6f7d56b0ccf72802a2b653f5e1cf",
       "size": 16777216
     },
     {
-      "file": "pkg-2012777693f967d2.enc.part02",
-      "sha256": "3900a2c64107e3c4c3459350ee5cbff1f521407425e9623cce4e4622116f3e50",
+      "file": "pkg-f64ee7456859c8cf.enc.part02",
+      "sha256": "2336476ff5dc6924a66d82e566f0a65a290ea5690bab13ef2aa7d2fbdb19439c",
       "size": 16777216
     },
     {
-      "file": "pkg-2012777693f967d2.enc.part03",
-      "sha256": "9f2cb70848302e3c17232e029a4d88ddbd679db5815c87a741fbd8d18261b2ce",
-      "size": 12147316
+      "file": "pkg-f64ee7456859c8cf.enc.part03",
+      "sha256": "035528463e7e4247b325fd112274eb79931cd4d58131273ee36b7a723034f365",
+      "size": 12148649
     }
   ],
-  "sha256": "da554d7f9ea7765e092dd1fe0bdbb27c74ffdbf5ea73071fb103f5e20b7b60b0",
-  "signature": "+UiFYavgzWcdAR2qqtZESX3uNqNgEZ+2HyP8zhHegmd8trADg+4EzFoNY/NSqaO7YixzidlhZd2zagaIc4wcBQ==",
-  "size": 45701748,
-  "version": "1.10.1"
+  "sha256": "a90b229abd42ca238f164f4a4e2bef67396f306ed2f5a926a2f75535ab9600f1",
+  "signature": "03lxVZgwcRcCXhdaUbeAEULsbC9KD9wuCZkIS4jiparnxEMv5FXmXy138rKU52qFvrc6dKmXl44z7HgElSYFCQ==",
+  "size": 45703081,
+  "version": "1.10.2"
 }
