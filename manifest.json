@@ -1,25 +1,25 @@
 {
-  "file": "pkg-44519b3e4c5743e2.enc",
-  "notes": "穩定性修復：黑畫面/難連自動恢復、壅塞臨時降速、鍵盤開啟不縮圖",
+  "file": "pkg-580ef3707df22d2e.enc",
+  "notes": "鍵盤開啟上下自由平移：不縮圖，雙指上下拖曳露出被鍵盤遮住的下半部，關閉還原",
   "parts": [
     {
-      "file": "pkg-44519b3e4c5743e2.enc.part01",
-      "sha256": "48140bc684039f0470d0c47619e18ce24b4407194f757a93edc112339584b045",
+      "file": "pkg-580ef3707df22d2e.enc.part01",
+      "sha256": "a50656533c133036190ee02343bc74504d3be1887090fd54ccf6053f4720477d",
       "size": 16777216
     },
     {
-      "file": "pkg-44519b3e4c5743e2.enc.part02",
-      "sha256": "9b484d30633c748297bdcc2cd14189add693e05115c9a42b8f86ceabbdb43b8d",
+      "file": "pkg-580ef3707df22d2e.enc.part02",
+      "sha256": "524249704cab03c9c1ede6ac7afd861ebb3ed7af40e04bd540ad4a212513e8a1",
       "size": 16777216
     },
     {
-      "file": "pkg-44519b3e4c5743e2.enc.part03",
-      "sha256": "7e0b9fe2c1fc12d6dce11d98dbb91756d92d73ccb1fde817a4058e85b0b7735f",
-      "size": 12157001
+      "file": "pkg-580ef3707df22d2e.enc.part03",
+      "sha256": "eac2de5671d4f707f893591b380c9a8bc75d3a1ff79b09dedc1c4a308bed30d7",
+      "size": 12157794
     }
   ],
-  "sha256": "2fe8d64fbe0b8ac318ce28ef306e6e28d18138237d83535971abc0ef14005dfe",
-  "signature": "iPtPFjwEmPJSSZctzYM4K5z9lr/MDi2t09BnhkW0SOaNIxGMc0/va8hfnNbmHK4ezOVAZGa4ZWI+O01aU2keBQ==",
-  "size": 45711433,
-  "version": "1.10.3"
+  "sha256": "ee0eb44e9a199ee187986e2b5675fc6cae734c733cb36bddef59469b75cb2867",
+  "signature": "i9jYJ35CE0q2gAReXu3QDTt1k/2mIlrsac6YMpmzbwJTxPd0wW2yUen1P6X4zXFBoE2JN+AdzBYBTYyxNQm/Aw==",
+  "size": 45712226,
+  "version": "1.10.4"
 }
