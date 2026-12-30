@@ -1,25 +1,25 @@
 {
-  "file": "pkg-f64ee7456859c8cf.enc",
-  "notes": "剪貼簿同文字重送真的寫入並讀回驗證；觸控捲動標籤改清楚",
+  "file": "pkg-44519b3e4c5743e2.enc",
+  "notes": "穩定性修復：黑畫面/難連自動恢復、壅塞臨時降速、鍵盤開啟不縮圖",
   "parts": [
     {
-      "file": "pkg-f64ee7456859c8cf.enc.part01",
-      "sha256": "2172e7129cf5d211a05854b51a310d6ddd8d6f7d56b0ccf72802a2b653f5e1cf",
+      "file": "pkg-44519b3e4c5743e2.enc.part01",
+      "sha256": "48140bc684039f0470d0c47619e18ce24b4407194f757a93edc112339584b045",
       "size": 16777216
     },
     {
-      "file": "pkg-f64ee7456859c8cf.enc.part02",
-      "sha256": "2336476ff5dc6924a66d82e566f0a65a290ea5690bab13ef2aa7d2fbdb19439c",
+      "file": "pkg-44519b3e4c5743e2.enc.part02",
+      "sha256": "9b484d30633c748297bdcc2cd14189add693e05115c9a42b8f86ceabbdb43b8d",
       "size": 16777216
     },
     {
-      "file": "pkg-f64ee7456859c8cf.enc.part03",
-      "sha256": "035528463e7e4247b325fd112274eb79931cd4d58131273ee36b7a723034f365",
-      "size": 12148649
+      "file": "pkg-44519b3e4c5743e2.enc.part03",
+      "sha256": "7e0b9fe2c1fc12d6dce11d98dbb91756d92d73ccb1fde817a4058e85b0b7735f",
+      "size": 12157001
     }
   ],
-  "sha256": "a90b229abd42ca238f164f4a4e2bef67396f306ed2f5a926a2f75535ab9600f1",
-  "signature": "03lxVZgwcRcCXhdaUbeAEULsbC9KD9wuCZkIS4jiparnxEMv5FXmXy138rKU52qFvrc6dKmXl44z7HgElSYFCQ==",
-  "size": 45703081,
-  "version": "1.10.2"
+  "sha256": "2fe8d64fbe0b8ac318ce28ef306e6e28d18138237d83535971abc0ef14005dfe",
+  "signature": "iPtPFjwEmPJSSZctzYM4K5z9lr/MDi2t09BnhkW0SOaNIxGMc0/va8hfnNbmHK4ezOVAZGa4ZWI+O01aU2keBQ==",
+  "size": 45711433,
+  "version": "1.10.3"
 }
