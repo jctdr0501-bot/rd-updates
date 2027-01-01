@@ -1,25 +1,25 @@
 {
-  "file": "pkg-c1084ab8b3d7267d.enc",
-  "notes": "左鍵持續壓著修正：點兩下第二下按住立刻壓著，移動拖曳、放開才鬆開，不被長按右鍵搶走",
+  "file": "pkg-23dae4ddf3a23975.enc",
+  "notes": "一開始難連修正：首連喚醒顯示、記住成功擷取、初始位元率爬升、首幀階段顯示",
   "parts": [
     {
-      "file": "pkg-c1084ab8b3d7267d.enc.part01",
-      "sha256": "76df01bdd76a574f46d8f28f5cfece27b71f3f984d63506398778602a8239c1e",
+      "file": "pkg-23dae4ddf3a23975.enc.part01",
+      "sha256": "2546876a4ce8bdcc04dca870dbb54ec93925afd930906bff5bb3591488084e08",
       "size": 16777216
     },
     {
-      "file": "pkg-c1084ab8b3d7267d.enc.part02",
-      "sha256": "09f4098a4293d5a74da903e828942eafca1daee3e4781d9b397ed102e7908de8",
+      "file": "pkg-23dae4ddf3a23975.enc.part02",
+      "sha256": "69d7e2f1af9dbf833d4542f559161bf30e5aec9b73666a534a210cad6b2dce72",
       "size": 16777216
     },
     {
-      "file": "pkg-c1084ab8b3d7267d.enc.part03",
-      "sha256": "6fbb9575d93ad298e21b699fbc9bc62449f051bfe02a177bf1a2b6935a734231",
-      "size": 12158885
+      "file": "pkg-23dae4ddf3a23975.enc.part03",
+      "sha256": "35349954925bb97718a7194bacd27c698b567a933f7a7f8ec455daa6396cf153",
+      "size": 12167825
     }
   ],
-  "sha256": "ebfe70d925a1050672eb9922a1da812cd0c2872d86264074701bf1ecfa9220e4",
-  "signature": "kCjayvGtXVmagH/9HucBzkq2xo+BTdJgPbsIQRHV9PC9yzy4DuQJ6gIFttKRb0V6BzqOiJXyjLtGwj7E5KSUCw==",
-  "size": 45713317,
-  "version": "1.10.5"
+  "sha256": "671e2a8eb2bc652c3f41d2d76a884a7c04a810efe2b825bb2301f6f6121c92f1",
+  "signature": "mcj684aouXOcA/YBsVeGX13L8I4y14BVnFw89+4v4kmlK+LKVlLMvIGV+0iBZIBruHRu27aNI/PSc8e5euylDg==",
+  "size": 45722257,
+  "version": "1.10.6"
 }
