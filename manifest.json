@@ -1,25 +1,25 @@
 {
-  "file": "pkg-580ef3707df22d2e.enc",
-  "notes": "鍵盤開啟上下自由平移：不縮圖，雙指上下拖曳露出被鍵盤遮住的下半部，關閉還原",
+  "file": "pkg-c1084ab8b3d7267d.enc",
+  "notes": "左鍵持續壓著修正：點兩下第二下按住立刻壓著，移動拖曳、放開才鬆開，不被長按右鍵搶走",
   "parts": [
     {
-      "file": "pkg-580ef3707df22d2e.enc.part01",
-      "sha256": "a50656533c133036190ee02343bc74504d3be1887090fd54ccf6053f4720477d",
+      "file": "pkg-c1084ab8b3d7267d.enc.part01",
+      "sha256": "76df01bdd76a574f46d8f28f5cfece27b71f3f984d63506398778602a8239c1e",
       "size": 16777216
     },
     {
-      "file": "pkg-580ef3707df22d2e.enc.part02",
-      "sha256": "524249704cab03c9c1ede6ac7afd861ebb3ed7af40e04bd540ad4a212513e8a1",
+      "file": "pkg-c1084ab8b3d7267d.enc.part02",
+      "sha256": "09f4098a4293d5a74da903e828942eafca1daee3e4781d9b397ed102e7908de8",
       "size": 16777216
     },
     {
-      "file": "pkg-580ef3707df22d2e.enc.part03",
-      "sha256": "eac2de5671d4f707f893591b380c9a8bc75d3a1ff79b09dedc1c4a308bed30d7",
-      "size": 12157794
+      "file": "pkg-c1084ab8b3d7267d.enc.part03",
+      "sha256": "6fbb9575d93ad298e21b699fbc9bc62449f051bfe02a177bf1a2b6935a734231",
+      "size": 12158885
     }
   ],
-  "sha256": "ee0eb44e9a199ee187986e2b5675fc6cae734c733cb36bddef59469b75cb2867",
-  "signature": "i9jYJ35CE0q2gAReXu3QDTt1k/2mIlrsac6YMpmzbwJTxPd0wW2yUen1P6X4zXFBoE2JN+AdzBYBTYyxNQm/Aw==",
-  "size": 45712226,
-  "version": "1.10.4"
+  "sha256": "ebfe70d925a1050672eb9922a1da812cd0c2872d86264074701bf1ecfa9220e4",
+  "signature": "kCjayvGtXVmagH/9HucBzkq2xo+BTdJgPbsIQRHV9PC9yzy4DuQJ6gIFttKRb0V6BzqOiJXyjLtGwj7E5KSUCw==",
+  "size": 45713317,
+  "version": "1.10.5"
 }
