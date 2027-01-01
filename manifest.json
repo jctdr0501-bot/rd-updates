@@ -2,32 +2,32 @@
   "apk": {
     "apkSignature": "hvH5ddZN1OUVsyLlzH803Z5N4LSvYCyfnkb6Bb2UIbp1HZ8eu4TvehLn/kuDCI1iAW7Z+bZlMoyiEVxIDNR8BQ==",
     "file": "remote-desktop-v1.0.7.apk",
-    "notes": "APK 線上更新：開 App 檢查新版，App 內下載安裝",
+    "notes": "APK 線上更新檢查",
     "sha256": "0ac37afa5549c21977b57029d78c36dd9afc6105ad8f1dab70f19befe30b6aaf",
     "size": 46639,
     "version": "1.0.7"
   },
-  "file": "pkg-819532cd0a4c457a.enc",
-  "notes": "更新路徑回原本方式：GitHub主通道、Drive備援，兩邊檢查取較新版",
+  "file": "pkg-5ef9c7358756c0a0.enc",
+  "notes": "框選拖曳游標不動修正：拖曳中不再被主機回報吸附、移動立即送出",
   "parts": [
     {
-      "file": "pkg-819532cd0a4c457a.enc.part01",
-      "sha256": "6414bc3ffbdaf28ef38d19d45b7513a09e7f39db9c81e9a1559f0c96b672ede2",
+      "file": "pkg-5ef9c7358756c0a0.enc.part01",
+      "sha256": "f255703c810fd05c2c70a368a6a5f79275669a4b9f1351637243e6434a08f26a",
       "size": 16777216
     },
     {
-      "file": "pkg-819532cd0a4c457a.enc.part02",
-      "sha256": "a2aea950553d51938c2f20e5cf4edf042e05d2f31fce7454608c887fbb48112a",
+      "file": "pkg-5ef9c7358756c0a0.enc.part02",
+      "sha256": "70dd7ae17e0c3c1abb8726060b266275b7b8182dab9849e36aa5204826936c9b",
       "size": 16777216
     },
     {
-      "file": "pkg-819532cd0a4c457a.enc.part03",
-      "sha256": "f2cd10d27f4c3ee3ea063ae96ba48bb9c96c4ebe054d96348f9205f84ceae027",
-      "size": 12223341
+      "file": "pkg-5ef9c7358756c0a0.enc.part03",
+      "sha256": "182003cbef18bd1af35e68fb369adea51b56211e3f7c367f87503d5fdd7c0320",
+      "size": 12223849
     }
   ],
-  "sha256": "6f7ab0df4a9bddbc6689e94965c41496c5b53360bde666951fb1a2d5b1028c68",
-  "signature": "8M+VNdu3itSfneg6om1LpmG/5JGYbzT0oYKLSxhtkOf04/d7vIsksCtIFwzTCeXpZoDN8+onlshCO+tQWMfDDw==",
-  "size": 45777773,
-  "version": "1.10.10"
+  "sha256": "3d4bf5536ebeb27e06aa227304a36cdbdea1d985d28a1edec7b4748e682a7d85",
+  "signature": "opEMj/HFrwqt1tuLWiZc1QiONwN8WPjvkeW5T7TmCrmUg5CebbS5XwdVZS9gRPj5RxrP8py8Tc6fy2XVg6/QAg==",
+  "size": 45778281,
+  "version": "1.10.11"
 }
