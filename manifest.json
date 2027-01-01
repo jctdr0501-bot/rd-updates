@@ -1,25 +1,33 @@
 {
-  "file": "pkg-23dae4ddf3a23975.enc",
-  "notes": "一開始難連修正：首連喚醒顯示、記住成功擷取、初始位元率爬升、首幀階段顯示",
+  "apk": {
+    "apkSignature": "hvH5ddZN1OUVsyLlzH803Z5N4LSvYCyfnkb6Bb2UIbp1HZ8eu4TvehLn/kuDCI1iAW7Z+bZlMoyiEVxIDNR8BQ==",
+    "file": "remote-desktop-v1.0.7.apk",
+    "notes": "APK 線上更新：開 App 檢查新版，App 內下載安裝",
+    "sha256": "0ac37afa5549c21977b57029d78c36dd9afc6105ad8f1dab70f19befe30b6aaf",
+    "size": 46639,
+    "version": "1.0.7"
+  },
+  "file": "pkg-819532cd0a4c457a.enc",
+  "notes": "更新路徑回原本方式：GitHub主通道、Drive備援，兩邊檢查取較新版",
   "parts": [
     {
-      "file": "pkg-23dae4ddf3a23975.enc.part01",
-      "sha256": "2546876a4ce8bdcc04dca870dbb54ec93925afd930906bff5bb3591488084e08",
+      "file": "pkg-819532cd0a4c457a.enc.part01",
+      "sha256": "6414bc3ffbdaf28ef38d19d45b7513a09e7f39db9c81e9a1559f0c96b672ede2",
       "size": 16777216
     },
     {
-      "file": "pkg-23dae4ddf3a23975.enc.part02",
-      "sha256": "69d7e2f1af9dbf833d4542f559161bf30e5aec9b73666a534a210cad6b2dce72",
+      "file": "pkg-819532cd0a4c457a.enc.part02",
+      "sha256": "a2aea950553d51938c2f20e5cf4edf042e05d2f31fce7454608c887fbb48112a",
       "size": 16777216
     },
     {
-      "file": "pkg-23dae4ddf3a23975.enc.part03",
-      "sha256": "35349954925bb97718a7194bacd27c698b567a933f7a7f8ec455daa6396cf153",
-      "size": 12167825
+      "file": "pkg-819532cd0a4c457a.enc.part03",
+      "sha256": "f2cd10d27f4c3ee3ea063ae96ba48bb9c96c4ebe054d96348f9205f84ceae027",
+      "size": 12223341
     }
   ],
-  "sha256": "671e2a8eb2bc652c3f41d2d76a884a7c04a810efe2b825bb2301f6f6121c92f1",
-  "signature": "mcj684aouXOcA/YBsVeGX13L8I4y14BVnFw89+4v4kmlK+LKVlLMvIGV+0iBZIBruHRu27aNI/PSc8e5euylDg==",
-  "size": 45722257,
-  "version": "1.10.6"
+  "sha256": "6f7ab0df4a9bddbc6689e94965c41496c5b53360bde666951fb1a2d5b1028c68",
+  "signature": "8M+VNdu3itSfneg6om1LpmG/5JGYbzT0oYKLSxhtkOf04/d7vIsksCtIFwzTCeXpZoDN8+onlshCO+tQWMfDDw==",
+  "size": 45777773,
+  "version": "1.10.10"
 }
