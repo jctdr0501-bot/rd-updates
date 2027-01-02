@@ -7,27 +7,27 @@
     "size": 46639,
     "version": "1.0.7"
   },
-  "file": "pkg-38d0fa2c0735aa26.enc",
-  "notes": "框選還原最早 v1.0.0 拖曳路徑：滑動才按下、相對移動同通道、拖曳鎖定直接按下放開",
+  "file": "pkg-99f87dad1b2f4525.enc",
+  "notes": "移除框選診斷座標畫面顯示，拖曳維持還原最早版路徑",
   "parts": [
     {
-      "file": "pkg-38d0fa2c0735aa26.enc.part01",
-      "sha256": "e92f3a5a1dae88262c4fa6139b1bf4f9a2ccd7648a1e5900b95be86ccde253ba",
+      "file": "pkg-99f87dad1b2f4525.enc.part01",
+      "sha256": "0e35b8bd59c15411ec1bfb76602c94d6537556b3ee32dc7e14fdf838020eb9de",
       "size": 16777216
     },
     {
-      "file": "pkg-38d0fa2c0735aa26.enc.part02",
-      "sha256": "a9487654ea89d968cbb0c9fd45480cdf4b2624d08015d7be909bd16bdf0aaa2a",
+      "file": "pkg-99f87dad1b2f4525.enc.part02",
+      "sha256": "48c49c09cb271d80ecc06354cd07bb82b84a8d56434b1b607939b59d54836443",
       "size": 16777216
     },
     {
-      "file": "pkg-38d0fa2c0735aa26.enc.part03",
-      "sha256": "8e3c4ee38385c3cd92164753217330cd7a80aba9e8fa0abeaa79ffa680964a68",
-      "size": 12229392
+      "file": "pkg-99f87dad1b2f4525.enc.part03",
+      "sha256": "8040e0296d0bf06cccc5124e6636bc26d40ac76e36a45e65f40948b54e4e3e34",
+      "size": 12228920
     }
   ],
-  "sha256": "30d2ce02ab139770afb3db2f5d7192811bb2c00f2dbfc07087ae7747efa29451",
-  "signature": "UolWIEyfJXDDVSQJ6JeuA27WytzMPwkYF7tSXDK8ZzlbCKtdWWEgwrgMmeBu4xp75iQCPRqnHOZmwKoDkP3rBQ==",
-  "size": 45783824,
-  "version": "1.10.14"
+  "sha256": "a5a6e1048ae5d425956e350c53da41699976f1e3634058b78a67326bb927d435",
+  "signature": "8hhOimy78wq/FZYKRQKIhoZ6Banvaxh/LhV8JlawuscvtizETHHXGGH2mooJiwAxUvw4INn5vVolzMwodIznBQ==",
+  "size": 45783352,
+  "version": "1.10.15"
 }
