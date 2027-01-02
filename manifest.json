@@ -7,27 +7,27 @@
     "size": 46639,
     "version": "1.0.7"
   },
-  "file": "pkg-0888a2e2eb2ca76f.enc",
-  "notes": "框選相對拖曳：撤絕對映射亂跳，手指位移直接對應畫面比例，拖曳中停校正",
+  "file": "pkg-38d0fa2c0735aa26.enc",
+  "notes": "框選還原最早 v1.0.0 拖曳路徑：滑動才按下、相對移動同通道、拖曳鎖定直接按下放開",
   "parts": [
     {
-      "file": "pkg-0888a2e2eb2ca76f.enc.part01",
-      "sha256": "eb837298816f8e07fa6081bceabaf03158e4b056444e53e4fb213785f724970b",
+      "file": "pkg-38d0fa2c0735aa26.enc.part01",
+      "sha256": "e92f3a5a1dae88262c4fa6139b1bf4f9a2ccd7648a1e5900b95be86ccde253ba",
       "size": 16777216
     },
     {
-      "file": "pkg-0888a2e2eb2ca76f.enc.part02",
-      "sha256": "b8dc5b7dda2325704c1ad2558e0f07e857a20fb7fc3572a4843bea7bca8bcb1a",
+      "file": "pkg-38d0fa2c0735aa26.enc.part02",
+      "sha256": "a9487654ea89d968cbb0c9fd45480cdf4b2624d08015d7be909bd16bdf0aaa2a",
       "size": 16777216
     },
     {
-      "file": "pkg-0888a2e2eb2ca76f.enc.part03",
-      "sha256": "8efa6a133c5722e1888eadd83ec269fad437d4035adc588440da022b431df1ab",
-      "size": 12228945
+      "file": "pkg-38d0fa2c0735aa26.enc.part03",
+      "sha256": "8e3c4ee38385c3cd92164753217330cd7a80aba9e8fa0abeaa79ffa680964a68",
+      "size": 12229392
     }
   ],
-  "sha256": "fe7e7d223f62f1b3555d8317b2935b8642dce8c656a3ad8317381fee140d8ba4",
-  "signature": "+juRGQDKkk95wUbQyvhBzKYr6CDRVUyH+0zHq7cVsVpau5/bctNNWndVVn/kQsQV9oy+vM/AcSycZjkfM9ayAA==",
-  "size": 45783377,
-  "version": "1.10.13"
+  "sha256": "30d2ce02ab139770afb3db2f5d7192811bb2c00f2dbfc07087ae7747efa29451",
+  "signature": "UolWIEyfJXDDVSQJ6JeuA27WytzMPwkYF7tSXDK8ZzlbCKtdWWEgwrgMmeBu4xp75iQCPRqnHOZmwKoDkP3rBQ==",
+  "size": 45783824,
+  "version": "1.10.14"
 }
